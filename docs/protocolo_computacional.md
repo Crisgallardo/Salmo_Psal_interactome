@@ -138,10 +138,47 @@ EM-90, también.)
 
 ### 1.5 Localización subcelular
 
-Pendiente. SignalP 6 requiere licencia, DeepSig en conda está fijado a TensorFlow 2.2
-y no instala, y DeepTMHMM y TMbed requieren GPU y descarga de modelos. Se ejecuta
-TMbed (ProtT5 + CNN; predice péptido señal, hélices transmembrana y hebras beta
-transmembrana en un solo modelo) en Modal sobre GPU.
+SignalP 6 requiere licencia académica y DeepSig en conda está fijado a TensorFlow 2.2,
+que ya no instala. Se usa **TMbed** (ProtT5-XL-U50 + CNN), que predice en un solo modelo
+péptido señal, hélices transmembrana y hebras beta transmembrana, instalado desde
+`git+https://github.com/BernhoferM/TMbed.git` y ejecutado en Modal sobre una GPU A10G
+(`--out-format 0`, `--batch-size 4000`, pesos cacheados en el volumen `psal-screening`).
+
+Se predicen las **30.441 secuencias distintas** por md5 (de 288.745 proteínas en total),
+en 12 min 34 s de predicción. Cada secuencia se clasifica a partir de su cadena de
+topología:
+
+| clase | regla | proteínas |
+|---|---|---|
+| OMP (barril beta) | ≥1 hebra beta transmembrana | 382 |
+| secretada/periplásmica | péptido señal y ninguna hélice TM | 1.767 |
+| membrana con PS | péptido señal y ≥1 hélice TM | 350 |
+| membrana interna | ≥1 hélice TM sin péptido señal | 4.265 |
+| citoplasmática | ninguna de las anteriores | 23.677 |
+
+Las tres primeras clases forman el **surfaceome/secretoma: 2.499 proteínas distintas**.
+
+La topología se cruza con el pangenoma asignando a cada cluster la clase mayoritaria de
+sus miembros. De los 11.286 clusters, **773 son de superficie** (117 OMP, 559
+secretadas/periplásmicas, 97 de membrana con péptido señal). Por conservación sobre los
+92 genomas chilenos:
+
+| tipo | definición | clusters |
+|---|---|---|
+| core-ambos | ≥95% en LF-89 y en EM-90 | 181 |
+| solo-LF89 | ≥90% en LF-89, ≤10% en EM-90, validado al 50% | 12 |
+| solo-EM90 | ≥90% en EM-90, ≤10% en LF-89, validado al 50% | 13 |
+| variable | el resto | 567 |
+
+La tabla de los 206 clusters core y específicos está en
+`results/surfaceome_psalmonis.csv`; la tabla completa de los 773, con el representante
+de cada cluster, queda en el volumen `psal-screening` de Modal
+(`out/surfaceome_all.csv`).
+
+Los 181 core-ambos son el conjunto de partida para el co-folding, porque una vacuna que
+cubra los dos genogrupos necesita antígenos presentes en ambos. Los 25 específicos se
+reservan como marcadores de genogrupo, no como antígenos de la quimera. El
+reclustering al 50% ya descartó los que parecían ausencias y eran ortólogos divergentes.
 
 ---
 
