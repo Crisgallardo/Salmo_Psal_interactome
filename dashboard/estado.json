@@ -5,8 +5,8 @@
   "resumen": "Screening estructural de antígenos de <i>Piscirickettsia salmonis</i> para una vacuna recombinante en <i>Salmo salar</i>: pangenoma de los genogrupos LF-89 y EM-90, surfaceome y secretoma del patógeno, co-folding con Boltz-2 contra receptores inmunes y de adhesión del salmón, y priorización por un score compuesto.",
   "actualizado": "2026-12-25",
   "computo": "Local + Modal (Boltz-2, TMbed)",
-  "protocolo_url": "https://github.com/Crisgallardo/Salmo_Psal_interactome/blob/main/docs/protocolo_computacional.md",
-  "repo_url": "https://github.com/Crisgallardo/Salmo_Psal_interactome",
+  "protocolo_url": "https://github.com/Crisgallardo/Ssa_Psal_interactome/blob/main/docs/protocolo_computacional.md",
+  "repo_url": "https://github.com/Crisgallardo/Ssa_Psal_interactome",
   "tiles": [
     {
       "label": "Genomas P. salmonis (RefSeq)",
