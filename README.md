@@ -1,4 +1,4 @@
-# Salmo_Psal_interactome
+# Ssal_Psal_interactome
 
 Análisis estructural de interacciones entre proteínas de *Salmo salar* y *Piscirickettsia salmonis*,
 orientado a priorizar candidatos para el desarrollo de una vacuna recombinante en salmón del Atlántico.
