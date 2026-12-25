@@ -12,24 +12,23 @@ y lista corta de candidatos aún pendientes.
 
 ## Dashboard
 
-📊 https://crisgallardo.github.io/Salmo_Psal_interactome/
+📊 https://crisgallardo.github.io/Ssal_Psal_interactome/
 
 Página de estado generada por [`scripts/build_dashboard.py`](scripts/build_dashboard.py)
 desde [`dashboard/estado.json`](dashboard/estado.json), única fuente de sus cifras. Solo
 muestra resultados ya corridos; lo demás aparece como pendiente.
 
-Estado de la publicación (revisado el 2026-12-25, 18:35 UTC):
+Estado de la publicación (revisado el 2026-12-25, 18:55 UTC):
 
-- [x] GitHub Pages activado en el repositorio.
+- [x] GitHub Pages activado, con Source = GitHub Actions.
 - [x] Merge del PR del dashboard
-      ([#2](https://github.com/Crisgallardo/Salmo_Psal_interactome/pull/2)).
+      ([#2](https://github.com/Crisgallardo/Ssal_Psal_interactome/pull/2)).
 - [x] El workflow `Dashboard (GitHub Pages)` construye y publica sin errores; la URL
       muestra el dashboard.
-- [ ] **Source de Pages = GitHub Actions.** Sigue en *Deploy from a branch*: en cada push
-      a `main` corren dos publicaciones a la vez (la del README por Jekyll y la del
-      dashboard) y la que termina última queda en la URL. Cambiarlo en
-      [Settings → Pages](https://github.com/Crisgallardo/Salmo_Psal_interactome/settings/pages).
-      Si la URL vuelve a mostrar el README, relanzar el workflow desde la pestaña Actions.
+
+El workflow publica en cada push a `main` que toque `dashboard/`,
+`scripts/build_dashboard.py` o el propio workflow, una vez al día y a mano desde la
+pestaña Actions. El repositorio se llama `Ssal_Psal_interactome`; si cambia de nombre, cambia también la URL de la página y hay que actualizar `dashboard/estado.json`, este README y `dashboard/README.md`.
 
 ## Estructura
 

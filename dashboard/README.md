@@ -1,7 +1,7 @@
 # Dashboard del proyecto
 
 Página de estado publicada en GitHub Pages:
-https://crisgallardo.github.io/Salmo_Psal_interactome/
+https://crisgallardo.github.io/Ssal_Psal_interactome/
 
 - `estado.json` es la única fuente de las cifras. Solo entra lo que salió de un análisis
   ya corrido; lo que falta se deja en `null` (o en `pendientes`) y la página lo muestra
