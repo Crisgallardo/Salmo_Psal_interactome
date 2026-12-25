@@ -1,0 +1,207 @@
+tipo,clase,producto,freq_92,f_LF89,f_EM90,hebras_beta,helices_TM,largo_aa
+core-ambos,membrana con PS,vWA domain-containing protein,1.0,1.0,1.0,0,1,735
+core-ambos,secretada/periplasmica,transglycosylase SLT domain-containing protein,1.0,1.0,1.0,0,0,182
+core-ambos,secretada/periplasmica,lytic murein transglycosylase B,1.0,1.0,1.0,0,0,353
+core-ambos,secretada/periplasmica,glucosaminidase domain-containing protein,1.0,1.0,1.0,0,0,243
+core-ambos,membrana con PS,DUF3750 domain-containing protein,1.0,1.0,1.0,0,1,253
+core-ambos,secretada/periplasmica,thioredoxin domain-containing protein,1.0,1.0,1.0,0,0,284
+core-ambos,OMP (barril beta),TolC family outer membrane protein,1.0,1.0,1.0,4,0,480
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,102
+core-ambos,secretada/periplasmica,outer membrane protein assembly factor BamE,1.0,1.0,1.0,0,0,114
+core-ambos,secretada/periplasmica,efflux RND transporter periplasmic adaptor subunit,1.0,1.0,1.0,0,0,482
+core-ambos,secretada/periplasmica,L;D-transpeptidase family protein,1.0,1.0,1.0,0,0,304
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,141
+core-ambos,secretada/periplasmica,COG3014 family protein,1.0,1.0,1.0,0,0,468
+core-ambos,secretada/periplasmica,D-alanyl-D-alanine carboxypeptidase,1.0,1.0,1.0,0,0,475
+core-ambos,secretada/periplasmica,MlaA family lipoprotein,1.0,1.0,1.0,0,0,265
+core-ambos,OMP (barril beta),TolC family outer membrane protein,1.0,1.0,1.0,4,0,441
+core-ambos,OMP (barril beta),outer membrane protein,1.0,1.0,1.0,8,0,207
+core-ambos,membrana con PS,PilW family protein,1.0,1.0,1.0,0,1,282
+core-ambos,secretada/periplasmica,S1C family serine protease,1.0,1.0,1.0,0,0,367
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,154
+core-ambos,OMP (barril beta),YjbH domain-containing protein,1.0,1.0,1.0,12,0,271
+core-ambos,secretada/periplasmica,YcfL family protein,1.0,1.0,1.0,0,0,134
+core-ambos,OMP (barril beta),outer membrane protein,1.0,1.0,1.0,8,0,208
+core-ambos,secretada/periplasmica,phospholipase D-like domain-containing protein,1.0,1.0,1.0,0,0,216
+core-ambos,secretada/periplasmica,lipoprotein insertase outer membrane protein LolB,1.0,1.0,1.0,0,0,220
+core-ambos,membrana con PS,ubiquinol oxidase subunit II,1.0,1.0,1.0,0,2,313
+core-ambos,secretada/periplasmica,flagellar basal body L-ring protein FlgH,1.0,1.0,1.0,0,0,234
+core-ambos,OMP (barril beta),LbtU family siderophore porin,1.0,1.0,1.0,16,0,415
+core-ambos,secretada/periplasmica,OmpA family protein,1.0,1.0,1.0,0,0,213
+core-ambos,secretada/periplasmica,Do family serine endopeptidase,1.0,1.0,1.0,0,0,453
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,193
+core-ambos,secretada/periplasmica,WD40 repeat domain-containing protein,1.0,1.0,1.0,0,0,349
+core-ambos,membrana con PS,polysaccharide biosynthesis/export family protein,1.0,1.0,1.0,0,1,381
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,59
+core-ambos,OMP (barril beta),TonB-dependent receptor family protein,1.0,1.0,1.0,22,0,729
+core-ambos,secretada/periplasmica,D-alanyl-D-alanine carboxypeptidase,1.0,1.0,1.0,0,0,480
+core-ambos,membrana con PS,TraB/TrbI/VirB10 family T4SS protein,1.0,1.0,1.0,0,1,409
+core-ambos,secretada/periplasmica,DUF4402 domain-containing protein,1.0,1.0,1.0,0,0,259
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,252
+core-ambos,secretada/periplasmica,penicillin-binding protein activator LpoB,1.0,1.0,1.0,0,0,203
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,95
+core-ambos,secretada/periplasmica,phosphodiester glycosidase family protein,1.0,1.0,1.0,0,0,270
+core-ambos,secretada/periplasmica,substrate-binding periplasmic protein,1.0,1.0,1.0,0,0,264
+core-ambos,secretada/periplasmica,BufA1 family periplasmic bufferin-type metallophore,1.0,1.0,1.0,0,0,84
+core-ambos,OMP (barril beta),hypothetical protein,1.0,1.0,1.0,4,0,120
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,169
+core-ambos,membrana con PS,hypothetical protein,1.0,1.0,1.0,0,1,118
+core-ambos,OMP (barril beta),phospholipase A,1.0,1.0,1.0,11,0,324
+core-ambos,OMP (barril beta),OmpA family protein,1.0,1.0,1.0,8,0,326
+core-ambos,OMP (barril beta),OmpP1/FadL family transporter,1.0,1.0,1.0,14,0,424
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,92
+core-ambos,secretada/periplasmica,DNA/RNA non-specific endonuclease,1.0,1.0,1.0,0,0,274
+core-ambos,membrana con PS,type IV pilus assembly protein FimV,1.0,1.0,1.0,0,1,441
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,129
+core-ambos,secretada/periplasmica,outer membrane protein assembly factor BamB,1.0,1.0,1.0,0,0,407
+core-ambos,secretada/periplasmica,LolA family protein,1.0,1.0,1.0,0,0,246
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,273
+core-ambos,secretada/periplasmica,tol-pal system protein YbgF,1.0,1.0,1.0,0,0,309
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,219
+core-ambos,secretada/periplasmica,type IV pilus biogenesis/stability protein PilW,1.0,1.0,1.0,0,0,242
+core-ambos,secretada/periplasmica,SGNH/GDSL hydrolase family protein,1.0,1.0,1.0,0,0,336
+core-ambos,secretada/periplasmica,Tol-Pal system beta propeller repeat protein TolB,1.0,1.0,1.0,0,0,450
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,132
+core-ambos,secretada/periplasmica,DotH/IcmK family type IV secretion protein,1.0,1.0,1.0,0,0,279
+core-ambos,secretada/periplasmica,DotD/TraH family lipoprotein,1.0,1.0,1.0,0,0,167
+core-ambos,membrana con PS,TrbC/VirB2 family protein,1.0,1.0,1.0,0,2,118
+core-ambos,secretada/periplasmica,TrbG/VirB9 family P-type conjugative transfer protein,1.0,1.0,1.0,0,0,347
+core-ambos,secretada/periplasmica,glycerophosphodiester phosphodiesterase family protein,1.0,1.0,1.0,0,0,340
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,163
+core-ambos,OMP (barril beta),outer membrane beta-barrel protein,1.0,1.0,1.0,8,0,189
+core-ambos,secretada/periplasmica,protease inhibitor I42 family protein,1.0,1.0,1.0,0,0,165
+core-ambos,secretada/periplasmica,BufA1 family periplasmic bufferin-type metallophore,1.0,1.0,1.0,0,0,84
+core-ambos,OMP (barril beta),hypothetical protein,1.0,1.0,1.0,10,0,291
+core-ambos,secretada/periplasmica,DUF4402 domain-containing protein,1.0,1.0,1.0,0,0,143
+core-ambos,secretada/periplasmica,outer membrane family protein,1.0,1.0,1.0,0,0,176
+core-ambos,secretada/periplasmica,flagellar basal body P-ring chaperone FlgA,1.0,1.0,1.0,0,0,235
+core-ambos,secretada/periplasmica,flagellar basal body P-ring protein FlgI,1.0,1.0,1.0,0,0,388
+core-ambos,secretada/periplasmica,DNA/RNA non-specific endonuclease,1.0,1.0,1.0,0,0,254
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,60
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,96
+core-ambos,secretada/periplasmica,penicillin-binding protein activator,1.0,1.0,1.0,0,0,595
+core-ambos,secretada/periplasmica,FKBP-type peptidyl-prolyl cis-trans isomerase,1.0,1.0,1.0,0,0,259
+core-ambos,secretada/periplasmica,ABC transporter substrate-binding protein,1.0,1.0,1.0,0,0,323
+core-ambos,secretada/periplasmica,DsbA family protein,1.0,1.0,1.0,0,0,275
+core-ambos,membrana con PS,GspH/FimT family protein,1.0,1.0,1.0,0,1,177
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,430
+core-ambos,secretada/periplasmica,S41 family peptidase,1.0,1.0,1.0,0,0,435
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,137
+core-ambos,secretada/periplasmica,gamma-glutamyltransferase,1.0,1.0,1.0,0,0,586
+core-ambos,secretada/periplasmica,substrate-binding periplasmic protein,1.0,1.0,1.0,0,0,261
+core-ambos,secretada/periplasmica,TAXI family TRAP transporter solute-binding subunit,1.0,1.0,1.0,0,0,319
+core-ambos,OMP (barril beta),outer membrane protein,1.0,1.0,1.0,8,0,198
+core-ambos,secretada/periplasmica,SEL1-like repeat protein,1.0,1.0,1.0,0,0,125
+core-ambos,secretada/periplasmica,RT0821/Lpp0805 family surface protein,1.0,1.0,1.0,0,0,162
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,283
+core-ambos,secretada/periplasmica,hypothetical protein,1.0,1.0,1.0,0,0,203
+core-ambos,secretada/periplasmica,D-alanyl-D-alanine carboxypeptidase family protein,1.0,1.0,1.0,0,0,493
+core-ambos,OMP (barril beta),fimbria/pilus outer membrane usher protein,1.0,1.0,1.0,23,0,818
+core-ambos,secretada/periplasmica,DUF4823 domain-containing protein,1.0,1.0,1.0,0,0,192
+core-ambos,secretada/periplasmica,BufA2 family periplasmic bufferin-type metallophore,1.0,1.0,1.0,0,0,119
+core-ambos,secretada/periplasmica,LPS-assembly lipoprotein LptE,1.0,1.0,1.0,0,0,159
+core-ambos,OMP (barril beta),LbtU family siderophore porin,1.0,1.0,1.0,15,0,417
+core-ambos,secretada/periplasmica,hypothetical protein,0.989,0.977,1.0,0,0,230
+core-ambos,secretada/periplasmica,ABC transporter substrate-binding protein,0.989,0.977,1.0,0,0,593
+core-ambos,secretada/periplasmica,hypothetical protein,0.989,0.977,1.0,0,0,265
+core-ambos,membrana con PS,hypothetical protein,0.989,0.977,1.0,0,2,135
+core-ambos,OMP (barril beta),autotransporter assembly complex protein TamA,0.989,0.977,1.0,16,0,607
+core-ambos,secretada/periplasmica,MlaC/ttg2D family ABC transporter substrate-binding,0.989,0.977,1.0,0,0,217
+core-ambos,secretada/periplasmica,tetratricopeptide repeat protein,0.989,0.977,1.0,0,0,143
+core-ambos,secretada/periplasmica,delta-class carbonic anhydrase,0.989,0.977,1.0,0,0,266
+core-ambos,secretada/periplasmica,DotD/TraH family lipoprotein,0.989,0.977,1.0,0,0,168
+core-ambos,OMP (barril beta),outer membrane beta-barrel protein,0.989,1.0,0.979,8,0,214
+core-ambos,secretada/periplasmica,CsgG/HfaB family protein,0.989,0.977,1.0,0,0,355
+core-ambos,secretada/periplasmica,thioredoxin fold domain-containing protein,0.989,1.0,0.979,0,0,206
+core-ambos,secretada/periplasmica,YHYH protein,0.989,0.977,1.0,0,0,340
+core-ambos,secretada/periplasmica,outer membrane protein assembly factor BamD,0.989,0.977,1.0,0,0,259
+core-ambos,secretada/periplasmica,metallophosphoesterase,0.989,0.977,1.0,0,0,419
+core-ambos,secretada/periplasmica,LysM peptidoglycan-binding domain-containing protein,0.989,0.977,1.0,0,0,647
+core-ambos,secretada/periplasmica,ABC transporter substrate-binding protein,0.989,1.0,0.979,0,0,363
+core-ambos,secretada/periplasmica,SH3 domain-containing protein,0.989,0.977,1.0,0,0,519
+core-ambos,secretada/periplasmica,ATP-dependent zinc protease family protein,0.989,0.977,1.0,0,0,176
+core-ambos,secretada/periplasmica,tetratricopeptide repeat protein,0.989,0.977,1.0,0,0,240
+core-ambos,secretada/periplasmica,copper chaperone PCu(A)C,0.989,1.0,0.979,0,0,133
+core-ambos,secretada/periplasmica,substrate-binding periplasmic protein,0.989,0.977,1.0,0,0,305
+core-ambos,secretada/periplasmica,BON domain-containing protein,0.989,0.977,1.0,0,0,213
+core-ambos,secretada/periplasmica,DUF2066 domain-containing protein,0.989,0.977,1.0,0,0,356
+core-ambos,secretada/periplasmica,SEL1-like repeat protein,0.989,0.977,1.0,0,0,478
+core-ambos,OMP (barril beta),LPS-assembly protein LptD,0.989,0.977,1.0,26,0,834
+core-ambos,secretada/periplasmica,transglycosylase SLT domain-containing protein,0.989,1.0,0.979,0,0,212
+core-ambos,secretada/periplasmica,D-alanyl-D-alanine carboxypeptidase family protein,0.989,0.977,1.0,0,0,425
+core-ambos,secretada/periplasmica,glycoside hydrolase family 3 N-terminal domain,0.989,0.977,1.0,0,0,389
+core-ambos,secretada/periplasmica,FimV/HubP family polar landmark protein,0.989,0.977,1.0,0,0,187
+core-ambos,OMP (barril beta),DUF481 domain-containing protein,0.989,0.977,1.0,12,0,284
+core-ambos,secretada/periplasmica,substrate-binding periplasmic protein,0.989,0.977,1.0,0,0,248
+core-ambos,membrana con PS,hypothetical protein,0.989,0.977,1.0,0,6,345
+core-ambos,membrana con PS,hypothetical protein,0.989,1.0,0.979,0,1,74
+core-ambos,OMP (barril beta),OmpP1/FadL family transporter,0.989,1.0,0.979,14,0,426
+core-ambos,secretada/periplasmica,ABC transporter substrate-binding protein,0.989,0.977,1.0,0,0,323
+core-ambos,OMP (barril beta),DUF481 domain-containing protein,0.989,0.977,1.0,12,0,336
+core-ambos,secretada/periplasmica,substrate-binding periplasmic protein,0.989,0.977,1.0,0,0,232
+core-ambos,secretada/periplasmica,hypothetical protein,0.989,0.977,1.0,0,0,195
+core-ambos,secretada/periplasmica,alpha/beta fold hydrolase,0.989,1.0,0.979,0,0,340
+core-ambos,secretada/periplasmica,superoxide dismutase family protein,0.989,0.977,1.0,0,0,179
+core-ambos,secretada/periplasmica,OmpH family outer membrane protein,0.989,0.977,1.0,0,0,177
+core-ambos,secretada/periplasmica,flagellar protein MotY,0.989,0.977,1.0,0,0,296
+core-ambos,secretada/periplasmica,lipoprotein,0.989,0.977,1.0,0,0,144
+core-ambos,secretada/periplasmica,hypothetical protein,0.989,1.0,0.979,0,0,141
+core-ambos,secretada/periplasmica,Spy/CpxP family protein refolding chaperone,0.989,0.977,1.0,0,0,163
+core-ambos,membrana con PS,preprotein translocase subunit YajC,0.989,0.977,1.0,0,1,117
+core-ambos,membrana con PS,hypothetical protein,0.989,0.977,1.0,0,6,341
+core-ambos,secretada/periplasmica,substrate-binding periplasmic protein,0.989,1.0,0.979,0,0,251
+core-ambos,membrana con PS,MetQ/NlpA family ABC transporter substrate-binding,0.989,1.0,0.979,0,1,280
+core-ambos,membrana con PS,endolytic transglycosylase MltG,0.989,0.977,1.0,0,1,350
+core-ambos,membrana con PS,hypothetical protein,0.989,0.977,1.0,0,1,417
+core-ambos,membrana con PS,efflux RND transporter periplasmic adaptor subunit,0.989,1.0,0.979,0,1,354
+core-ambos,secretada/periplasmica,transglycosylase SLT domain-containing protein,0.989,0.977,1.0,0,0,651
+core-ambos,secretada/periplasmica,DUF4402 domain-containing protein,0.989,1.0,0.979,0,0,154
+core-ambos,membrana con PS,ubiquinol oxidase subunit II,0.989,0.977,1.0,0,2,312
+core-ambos,OMP (barril beta),porin family protein,0.989,0.977,1.0,16,0,485
+core-ambos,secretada/periplasmica,hypothetical protein,0.989,0.977,1.0,0,0,97
+core-ambos,membrana con PS,prepilin-type N-terminal cleavage/methylation domain,0.989,1.0,0.979,0,1,139
+core-ambos,secretada/periplasmica,CsiV family protein,0.989,0.977,1.0,0,0,242
+core-ambos,secretada/periplasmica,LPS transport periplasmic protein LptA,0.989,0.977,1.0,0,0,190
+core-ambos,secretada/periplasmica,DUF3530 family protein,0.989,0.977,1.0,0,0,287
+core-ambos,membrana con PS,asmA-like family protein,0.978,0.955,1.0,0,2,467
+core-ambos,secretada/periplasmica,hypothetical protein,0.978,0.977,0.979,0,0,165
+core-ambos,OMP (barril beta),beta strand repeat-containing protein,0.978,0.955,1.0,12,0,1494
+core-ambos,secretada/periplasmica,glycoside hydrolase family 17 protein,0.978,0.955,1.0,0,0,331
+core-ambos,OMP (barril beta),translocation/assembly module TamB domain,0.978,0.977,0.979,5,1,1100
+core-ambos,secretada/periplasmica,peptidyl-prolyl cis-trans isomerase SurA,0.978,0.955,1.0,0,0,423
+core-ambos,secretada/periplasmica,substrate-binding periplasmic protein,0.978,0.955,1.0,0,0,229
+core-ambos,secretada/periplasmica,head GIN domain-containing protein,0.978,0.955,1.0,0,0,268
+core-ambos,OMP (barril beta),outer membrane protein assembly factor BamA,0.978,0.977,0.979,16,0,797
+core-ambos,secretada/periplasmica,ABC transporter substrate-binding protein,0.978,0.977,0.979,0,0,326
+core-ambos,membrana con PS,DUF748 domain-containing protein,0.978,0.955,1.0,0,1,261
+core-ambos,secretada/periplasmica,N-acetylmuramoyl-L-alanine amidase,0.978,0.955,1.0,0,0,423
+core-ambos,membrana con PS,sodium:proton antiporter NhaD,0.978,0.955,1.0,0,14,473
+core-ambos,secretada/periplasmica,substrate-binding periplasmic protein,0.978,0.977,0.979,0,0,271
+core-ambos,membrana con PS,flagellar T3SS pore protein FliP,0.978,0.955,1.0,0,4,249
+core-ambos,secretada/periplasmica,hypothetical protein,0.967,0.977,0.958,0,0,178
+core-ambos,secretada/periplasmica,LPS translocon maturation chaperone LptM,0.967,0.955,0.979,0,0,47
+solo-LF89,secretada/periplasmica,DUF4402 domain-containing protein,0.489,1.0,0.021,0,0,142
+solo-LF89,secretada/periplasmica,WD40 repeat domain-containing protein,0.478,0.977,0.021,0,0,343
+solo-LF89,secretada/periplasmica,phospholipase D family nuclease,0.478,1.0,0.0,0,0,173
+solo-LF89,secretada/periplasmica,DotD/TraH family lipoprotein,0.457,0.932,0.021,0,0,167
+solo-LF89,secretada/periplasmica,hypothetical protein,0.457,0.955,0.0,0,0,298
+solo-LF89,membrana con PS,hypothetical protein,0.457,0.932,0.021,0,2,136
+solo-LF89,secretada/periplasmica,copper chaperone PCu(A)C domain-containing protein,0.446,0.932,0.0,0,0,163
+solo-LF89,membrana con PS,hypothetical protein,0.446,0.909,0.021,0,6,346
+solo-LF89,secretada/periplasmica,hypothetical protein,0.446,0.932,0.0,0,0,316
+solo-LF89,secretada/periplasmica,substrate-binding periplasmic protein,0.446,0.932,0.0,0,0,237
+solo-LF89,secretada/periplasmica,hypothetical protein,0.435,0.909,0.0,0,0,156
+solo-LF89,secretada/periplasmica,hypothetical protein,0.435,0.909,0.0,0,0,158
+solo-EM90,secretada/periplasmica,substrate-binding periplasmic protein,0.565,0.091,1.0,0,0,297
+solo-EM90,secretada/periplasmica,hypothetical protein,0.554,0.068,1.0,0,0,58
+solo-EM90,secretada/periplasmica,hypothetical protein,0.554,0.068,1.0,0,0,48
+solo-EM90,secretada/periplasmica,acid phosphatase AphA,0.554,0.068,1.0,0,0,236
+solo-EM90,secretada/periplasmica,hypothetical protein,0.543,0.068,0.979,0,0,161
+solo-EM90,secretada/periplasmica,hypothetical protein,0.533,0.068,0.958,0,0,127
+solo-EM90,OMP (barril beta),hypothetical protein,0.522,0.0,1.0,1,0,143
+solo-EM90,secretada/periplasmica,T2 family ribonuclease,0.522,0.0,1.0,0,0,247
+solo-EM90,secretada/periplasmica,hypothetical protein,0.522,0.023,0.979,0,0,232
+solo-EM90,secretada/periplasmica,substrate-binding periplasmic protein,0.522,0.0,1.0,0,0,134
+solo-EM90,secretada/periplasmica,hypothetical protein,0.522,0.023,0.979,0,0,148
+solo-EM90,secretada/periplasmica,hypothetical protein,0.5,0.0,0.958,0,0,148
+solo-EM90,secretada/periplasmica,hypothetical protein,0.489,0.0,0.938,0,0,194
