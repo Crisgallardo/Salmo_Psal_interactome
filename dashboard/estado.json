@@ -7,90 +7,279 @@
   "computo": "Local + Modal (Boltz-2, TMbed)",
   "protocolo_url": "https://github.com/Crisgallardo/Salmo_Psal_interactome/tree/main/docs",
   "repo_url": "https://github.com/Crisgallardo/Salmo_Psal_interactome",
-
   "tiles": [
-    {"label": "Genomas P. salmonis (RefSeq)", "valor": "93", "sub": "95 en GenBank · 44 LF-89 · 48 EM-90 · 1 NZ"},
-    {"label": "Clusters del pangenoma", "valor": "11.286", "sub": "MMseqs2 al 90% · 288.745 proteínas"},
-    {"label": "Core (92 genomas chilenos)", "valor": "1.034", "sub": "≥99% · 1.624 en ≥95% de ambos genogrupos"},
-    {"label": "Diferenciales validados", "valor": "349", "sub": "91 LF-89 · 258 EM-90 · de 497 aparentes"},
-    {"label": "Surfaceome + secretoma", "valor": null, "sub": "TMbed terminó · resultados por integrar"},
-    {"label": "Pares co-plegados", "valor": null, "sub": "pendiente paso 3 · tope 900 USD de GPU"},
-    {"label": "Candidatos en lista corta", "valor": null, "sub": "pendiente paso 4 · meta 8–15"}
+    {
+      "label": "Genomas P. salmonis (RefSeq)",
+      "valor": "93",
+      "sub": "95 en GenBank · 44 LF-89 · 48 EM-90 · 1 NZ"
+    },
+    {
+      "label": "Clusters del pangenoma",
+      "valor": "11.286",
+      "sub": "MMseqs2 al 90% · 288.745 proteínas"
+    },
+    {
+      "label": "Core (92 genomas chilenos)",
+      "valor": "1.034",
+      "sub": "≥99% · 1.624 en ≥95% de ambos genogrupos"
+    },
+    {
+      "label": "Diferenciales validados",
+      "valor": "349",
+      "sub": "91 LF-89 · 258 EM-90 · de 497 aparentes"
+    },
+    {
+      "label": "Surfaceome + secretoma",
+      "valor": "773",
+      "sub": "clusters de superficie · 181 core en ambos genogrupos"
+    },
+    {
+      "label": "Pares co-plegados",
+      "valor": null,
+      "sub": "pendiente paso 3 · tope 900 USD de GPU"
+    },
+    {
+      "label": "Candidatos en lista corta",
+      "valor": null,
+      "sub": "pendiente paso 4 · meta 8–15"
+    }
   ],
-
   "hallazgos": [
-    ["Los metadatos de cepa de NCBI no sirven para asignar genogrupo.", "Dos ensambles depositados como LF-89 (GCF_000297215.2 y GCF_000401515.2) tienen 99,97% de ANI con EM-90 y 96% con la cepa tipo. La asignación se ancla en ATCC VR-1361 (GCF_000300295.4)."],
-    ["Los genogrupos están bien separados.", "ANI intragrupo de 99,94% (LF-89) y 99,83% (EM-90) contra 95,81% entre grupos. El corte natural del clustering jerárquico está en k=3, no en k=2."],
-    ["NZRLO1 es un grupo externo.", "GCF_047948315.1 (Nueva Zelanda) tiene un ANI máximo de 92,93% con cualquier otro genoma; queda fuera del core y se conserva para polarizar variantes."],
-    ["3 de cada 10 diferencias aparentes eran ortólogos divergentes.", "Al re-clusterizar al 50% de identidad, 148 de 497 clusters específicos de genogrupo tenían ortólogo en el otro. Quedan 349 ausencias reales."],
-    ["Los diferenciales de superficie apuntan a sistemas de secreción y motilidad.", "LF-89 tiene componentes del T4SS Dot/Icm (DotD/TraH, DotG/IcmE/VirB10, DotM/IcmP) que EM-90 no tiene; EM-90 tiene una proteína BspA rica en leucinas y una flagelina que LF-89 no tiene."],
-    ["La anotación funcional no alcanza.", "El 49,9% de los clusters del pangenoma son proteínas hipotéticas; por eso el peso de la priorización recae en la estructura y el co-folding."]
+    [
+      "Los metadatos de cepa de NCBI no sirven para asignar genogrupo.",
+      "Dos ensambles depositados como LF-89 (GCF_000297215.2 y GCF_000401515.2) tienen 99,97% de ANI con EM-90 y 96% con la cepa tipo. La asignación se ancla en ATCC VR-1361 (GCF_000300295.4)."
+    ],
+    [
+      "Los genogrupos están bien separados.",
+      "ANI intragrupo de 99,94% (LF-89) y 99,83% (EM-90) contra 95,81% entre grupos. El corte natural del clustering jerárquico está en k=3, no en k=2."
+    ],
+    [
+      "NZRLO1 es un grupo externo.",
+      "GCF_047948315.1 (Nueva Zelanda) tiene un ANI máximo de 92,93% con cualquier otro genoma; queda fuera del core y se conserva para polarizar variantes."
+    ],
+    [
+      "3 de cada 10 diferencias aparentes eran ortólogos divergentes.",
+      "Al re-clusterizar al 50% de identidad, 148 de 497 clusters específicos de genogrupo tenían ortólogo en el otro. Quedan 349 ausencias reales."
+    ],
+    [
+      "Los diferenciales de superficie apuntan a sistemas de secreción y motilidad.",
+      "LF-89 tiene componentes del T4SS Dot/Icm (DotD/TraH, DotG/IcmE/VirB10, DotM/IcmP) que EM-90 no tiene; EM-90 tiene una proteína BspA rica en leucinas y una flagelina que LF-89 no tiene."
+    ],
+    [
+      "181 clusters de superficie están en los dos genogrupos.",
+      "Son el punto de partida del co-folding. Los 25 específicos (12 LF-89, 13 EM-90) quedan como marcadores de genogrupo, no como antígenos de la quimera."
+    ],
+    [
+      "La anotación funcional no alcanza.",
+      "El 49,9% de los clusters del pangenoma son proteínas hipotéticas; por eso el peso de la priorización recae en la estructura y el co-folding."
+    ]
   ],
-
   "fases": [
-    {"num": "1.1", "titulo": "Selección de genomas", "estado": "done", "texto": "93 ensambles RefSeq con anotación PGAP uniforme; los 2 de GenBank sin par RefSeq quedan fuera.", "detalle": "NCBI Datasets v2, taxón 1238. FASTA genómico, proteínas y GFF3 por ensamble. No se re-anota con Bakta porque RefSeq ya da una anotación uniforme."},
-    {"num": "1.2", "titulo": "Asignación de genogrupo por ANI", "estado": "done", "texto": "44 LF-89, 48 EM-90 y 1 externo (NZRLO1), anclados en la cepa tipo ATCC VR-1361.", "detalle": "skani (pyskani 0.3.0) todos contra todos, D = 100 − ANI, enlace promedio, corte k=3."},
-    {"num": "1.3", "titulo": "Pangenoma", "estado": "done", "texto": "11.286 clusters; core 1.034, soft-core 700, shell 2.145, cloud 7.407 sobre los 92 genomas chilenos.", "detalle": "mmseqs2 easy-cluster --min-seq-id 0.9 -c 0.8 --cov-mode 0 --cluster-mode 0 sobre 288.745 proteínas."},
-    {"num": "1.4", "titulo": "Validación de diferenciales", "estado": "done", "texto": "349 diferenciales reales (91 LF-89, 258 EM-90) tras descartar 148 ortólogos divergentes.", "detalle": "Específico = frecuencia ≥0,9 en un genogrupo y ≤0,1 en el otro. Re-clustering a --min-seq-id 0.5 -c 0.8. Prueba obligatoria antes de reportar cualquier diferencia entre genogrupos."},
-    {"num": "1.5", "titulo": "Localización subcelular (TMbed)", "estado": "in_progress", "texto": "TMbed corrió en Modal sobre GPU; falta integrar la tabla del surfaceome y secretoma.", "detalle": "SignalP 6 requiere licencia y DeepSig en conda no instala (TensorFlow 2.2). TMbed predice péptido señal, hélices TM y barriles beta en un solo modelo."},
-    {"num": "2", "titulo": "Receptores del salmón y filtro por expresión", "estado": "todo", "texto": "Proteoma Ssal_v3.1, curación de receptores inmunes y de adhesión, filtrados por las tablas de expresión del investigador.", "detalle": "TLRs, lectinas tipo C, integrinas, receptores scavenger, del complemento y MHC I/II. Esperando las tablas de single-cell y transcriptómica de tejidos durante la infección."},
-    {"num": "3", "titulo": "Co-folding e inmunoinformática", "estado": "todo", "texto": "Boltz-2 en Modal sobre los pares seleccionados, con distribución nula propia; monómeros y epítopos B.", "detalle": "MSA precalculado por proteína y no por par; recorte a dominios extracelulares antes de plegar. Umbrales de ipTM/PAE fijados contra pares aleatorios. Epítopos B con BepiPred y DiscoTope; epítopos T como evidencia débil (no hay predictores de MHC de salmón)."},
-    {"num": "4", "titulo": "Score compuesto y lista corta", "estado": "todo", "texto": "Ponderación de los cinco criterios, lista corta de 8 a 15 antígenos y diseño de construcciones.", "detalle": "Evaluar cóctel de proteínas recombinantes y quimera multiepítopo con cobertura de ambos genogrupos."}
+    {
+      "num": "1.1",
+      "titulo": "Selección de genomas",
+      "estado": "done",
+      "texto": "93 ensambles RefSeq con anotación PGAP uniforme; los 2 de GenBank sin par RefSeq quedan fuera.",
+      "detalle": "NCBI Datasets v2, taxón 1238. FASTA genómico, proteínas y GFF3 por ensamble. No se re-anota con Bakta porque RefSeq ya da una anotación uniforme."
+    },
+    {
+      "num": "1.2",
+      "titulo": "Asignación de genogrupo por ANI",
+      "estado": "done",
+      "texto": "44 LF-89, 48 EM-90 y 1 externo (NZRLO1), anclados en la cepa tipo ATCC VR-1361.",
+      "detalle": "skani (pyskani 0.3.0) todos contra todos, D = 100 − ANI, enlace promedio, corte k=3."
+    },
+    {
+      "num": "1.3",
+      "titulo": "Pangenoma",
+      "estado": "done",
+      "texto": "11.286 clusters; core 1.034, soft-core 700, shell 2.145, cloud 7.407 sobre los 92 genomas chilenos.",
+      "detalle": "mmseqs2 easy-cluster --min-seq-id 0.9 -c 0.8 --cov-mode 0 --cluster-mode 0 sobre 288.745 proteínas."
+    },
+    {
+      "num": "1.4",
+      "titulo": "Validación de diferenciales",
+      "estado": "done",
+      "texto": "349 diferenciales reales (91 LF-89, 258 EM-90) tras descartar 148 ortólogos divergentes.",
+      "detalle": "Específico = frecuencia ≥0,9 en un genogrupo y ≤0,1 en el otro. Re-clustering a --min-seq-id 0.5 -c 0.8. Prueba obligatoria antes de reportar cualquier diferencia entre genogrupos."
+    },
+    {
+      "num": "1.5",
+      "titulo": "Localización subcelular (TMbed)",
+      "estado": "done",
+      "texto": "2.499 proteínas de superficie o secretadas, agrupadas en 773 clusters; 181 presentes en ambos genogrupos.",
+      "detalle": "TMbed (ProtT5 + CNN) en Modal sobre GPU A10G, sobre las 30.441 secuencias distintas por md5. SignalP 6 requiere licencia y DeepSig en conda no instala. Cada cluster toma la clase mayoritaria de sus miembros."
+    },
+    {
+      "num": "2",
+      "titulo": "Receptores del salmón y filtro por expresión",
+      "estado": "todo",
+      "texto": "Proteoma Ssal_v3.1, curación de receptores inmunes y de adhesión, filtrados por las tablas de expresión del investigador.",
+      "detalle": "TLRs, lectinas tipo C, integrinas, receptores scavenger, del complemento y MHC I/II. Esperando las tablas de single-cell y transcriptómica de tejidos durante la infección."
+    },
+    {
+      "num": "3",
+      "titulo": "Co-folding e inmunoinformática",
+      "estado": "todo",
+      "texto": "Boltz-2 en Modal sobre los pares seleccionados, con distribución nula propia; monómeros y epítopos B.",
+      "detalle": "MSA precalculado por proteína y no por par; recorte a dominios extracelulares antes de plegar. Umbrales de ipTM/PAE fijados contra pares aleatorios. Epítopos B con BepiPred y DiscoTope; epítopos T como evidencia débil (no hay predictores de MHC de salmón)."
+    },
+    {
+      "num": "4",
+      "titulo": "Score compuesto y lista corta",
+      "estado": "todo",
+      "texto": "Ponderación de los cinco criterios, lista corta de 8 a 15 antígenos y diseño de construcciones.",
+      "detalle": "Evaluar cóctel de proteínas recombinantes y quimera multiepítopo con cobertura de ambos genogrupos."
+    }
   ],
-
   "genogrupos": [
-    {"grupo": "LF-89", "n": 44, "ani_intra": "99,94%", "ani_otro": "95,81%"},
-    {"grupo": "EM-90", "n": 48, "ani_intra": "99,83%", "ani_otro": "95,81%"},
-    {"grupo": "NZRLO1 (Nueva Zelanda)", "n": 1, "ani_intra": "—", "ani_otro": "≤92,93%"}
+    {
+      "grupo": "LF-89",
+      "n": 44,
+      "ani_intra": "99,94%",
+      "ani_otro": "95,81%"
+    },
+    {
+      "grupo": "EM-90",
+      "n": 48,
+      "ani_intra": "99,83%",
+      "ani_otro": "95,81%"
+    },
+    {
+      "grupo": "NZRLO1 (Nueva Zelanda)",
+      "n": 1,
+      "ani_intra": "—",
+      "ani_otro": "≤92,93%"
+    }
   ],
-
   "pangenoma": [
-    {"categoria": "core", "definicion": "≥99% de los genomas", "n": 1034},
-    {"categoria": "soft-core", "definicion": "95–99%", "n": 700},
-    {"categoria": "shell", "definicion": "15–95%", "n": 2145},
-    {"categoria": "cloud", "definicion": "<15%", "n": 7407}
+    {
+      "categoria": "core",
+      "definicion": "≥99% de los genomas",
+      "n": 1034
+    },
+    {
+      "categoria": "soft-core",
+      "definicion": "95–99%",
+      "n": 700
+    },
+    {
+      "categoria": "shell",
+      "definicion": "15–95%",
+      "n": 2145
+    },
+    {
+      "categoria": "cloud",
+      "definicion": "<15%",
+      "n": 7407
+    }
   ],
-
   "diferenciales": {
     "aparentes": 497,
     "ortologos_divergentes": 148,
-    "reales": {"LF-89": 91, "EM-90": 258}
+    "reales": {
+      "LF-89": 91,
+      "EM-90": 258
+    }
   },
-
   "superficie_diferencial": [
-    {"proteina": "DotD/TraH (lipoproteína)", "sistema": "T4SS Dot/Icm", "presente": "LF-89", "ausente": "EM-90"},
-    {"proteina": "DotG/IcmE/VirB10", "sistema": "T4SS Dot/Icm", "presente": "LF-89", "ausente": "EM-90"},
-    {"proteina": "DotM/IcmP (acoplamiento)", "sistema": "T4SS Dot/Icm", "presente": "LF-89", "ausente": "EM-90"},
-    {"proteina": "BspA (repeticiones ricas en leucina)", "sistema": "proteína de superficie", "presente": "EM-90", "ausente": "LF-89"},
-    {"proteina": "Flagelina", "sistema": "flagelo", "presente": "EM-90", "ausente": "LF-89"}
+    {
+      "proteina": "DotD/TraH (lipoproteína)",
+      "sistema": "T4SS Dot/Icm",
+      "presente": "LF-89",
+      "ausente": "EM-90"
+    },
+    {
+      "proteina": "DotG/IcmE/VirB10",
+      "sistema": "T4SS Dot/Icm",
+      "presente": "LF-89",
+      "ausente": "EM-90"
+    },
+    {
+      "proteina": "DotM/IcmP (acoplamiento)",
+      "sistema": "T4SS Dot/Icm",
+      "presente": "LF-89",
+      "ausente": "EM-90"
+    },
+    {
+      "proteina": "BspA (repeticiones ricas en leucina)",
+      "sistema": "proteína de superficie",
+      "presente": "EM-90",
+      "ausente": "LF-89"
+    },
+    {
+      "proteina": "Flagelina",
+      "sistema": "flagelo",
+      "presente": "EM-90",
+      "ausente": "LF-89"
+    }
   ],
   "superficie_descartados": "DotH/IcmK, las dos proteínas TonB y el autotransportador de barril beta de EM-90 parecían específicos al 90% pero tienen ortólogo divergente en el otro genogrupo.",
-
   "cofolding": {
     "estado": "Diseño aprobado, sin pares corridos todavía.",
     "brazos": [
-      {"brazo": "Cribado", "pares": 6000, "semillas": 1, "rol": "Surfaceome/secretoma × receptores del salmón, sobre dominios"},
-      {"brazo": "Confirmación", "pares": 300, "semillas": 3, "rol": "Los mejores del cribado, estabilidad entre semillas"},
-      {"brazo": "Nulo aleatorio", "pares": 600, "semillas": 1, "rol": "Distribución nula para fijar umbrales de ipTM/PAE"}
+      {
+        "brazo": "Cribado",
+        "pares": 6000,
+        "semillas": 1,
+        "rol": "Surfaceome/secretoma (desde los 181 clusters core) × receptores del salmón, sobre dominios"
+      },
+      {
+        "brazo": "Confirmación",
+        "pares": 300,
+        "semillas": 3,
+        "rol": "Los mejores del cribado, estabilidad entre semillas"
+      },
+      {
+        "brazo": "Nulo aleatorio",
+        "pares": 600,
+        "semillas": 1,
+        "rol": "Distribución nula para fijar umbrales de ipTM/PAE"
+      }
     ],
     "costo_medido": "Boltz-2 en A100 40 GB: 105 s por predicción (logs de boltz-caligus-v2k7).",
     "aviso_costo": "El costo por par con dominios descansa en supuestos aún no medidos (sobrecosto por par y escalamiento con el tamaño). La estimación del diseño escalonado dio 907 USD, por encima del tope de 900; se re-estima con una corrida de calibración antes de lanzar."
   },
-
   "pendientes": [
-    {"id": "surfaceome", "titulo": "Surfaceome y secretoma etiquetado por genogrupo", "texto": "Aparece cuando se integre la salida de TMbed (paso 1.5)."},
-    {"id": "receptores", "titulo": "Receptores del salmón expresados", "texto": "Aparece cuando se carguen las tablas de expresión y se cure la lista de receptores (paso 2)."},
-    {"id": "cofold", "titulo": "Calibración y aciertos de co-folding", "texto": "Aparece cuando corra el brazo nulo y el cribado en Modal (paso 3)."},
-    {"id": "epitopos", "titulo": "Epítopos B y T", "texto": "Aparece cuando estén los monómeros y corran BepiPred y DiscoTope (paso 3)."},
-    {"id": "candidatos", "titulo": "Lista corta de antígenos", "texto": "Aparece con el score compuesto (paso 4)."}
+    {
+      "id": "receptores",
+      "titulo": "Receptores del salmón expresados",
+      "texto": "Aparece cuando se carguen las tablas de expresión y se cure la lista de receptores (paso 2)."
+    },
+    {
+      "id": "cofold",
+      "titulo": "Calibración y aciertos de co-folding",
+      "texto": "Aparece cuando corra el brazo nulo y el cribado en Modal (paso 3)."
+    },
+    {
+      "id": "epitopos",
+      "titulo": "Epítopos B y T",
+      "texto": "Aparece cuando estén los monómeros y corran BepiPred y DiscoTope (paso 3)."
+    },
+    {
+      "id": "candidatos",
+      "titulo": "Lista corta de antígenos",
+      "texto": "Aparece con el score compuesto (paso 4)."
+    }
   ],
-
   "entradas": [
-    {"nombre": "P. salmonis LF-89 ATCC VR-1361 (cepa tipo)", "accesion": "GCF_000300295.4", "check": "genome"},
-    {"nombre": "S. salar Ssal_v3.1", "accesion": "GCF_905237065.1", "check": "genome"},
-    {"nombre": "Tablas de expresión del investigador (single-cell y tejidos)", "accesion": null, "check": null, "estado": "no cargadas todavía"}
+    {
+      "nombre": "P. salmonis LF-89 ATCC VR-1361 (cepa tipo)",
+      "accesion": "GCF_000300295.4",
+      "check": "genome"
+    },
+    {
+      "nombre": "S. salar Ssal_v3.1",
+      "accesion": "GCF_905237065.1",
+      "check": "genome"
+    },
+    {
+      "nombre": "Tablas de expresión del investigador (single-cell y tejidos)",
+      "accesion": null,
+      "check": null,
+      "estado": "no cargadas todavía"
+    }
   ],
-
   "decisiones_abiertas": [
     "Ajustar el diseño escalonado del co-folding para que quepa en el tope de 900 USD, una vez medido el costo real por par con dominios.",
     "Qué receptores del salmón entran al co-folding, según las tablas de expresión que faltan por cargar.",
@@ -102,5 +291,50 @@
     "Pangenoma sobre los 93 ensambles RefSeq, con ANI por skani y clustering MMseqs2 en vez de Panaroo.",
     "MSA precalculado por proteína y no por par, y recorte a dominios antes de plegar.",
     "Formato de vacuna a evaluar: cóctel de proteínas y quimera multiepítopo."
-  ]
+  ],
+  "surfaceome": {
+    "proteinas": [
+      {
+        "clase": "secretada/periplásmica",
+        "regla": "péptido señal sin hélices TM",
+        "n": 1767
+      },
+      {
+        "clase": "OMP (barril beta)",
+        "regla": "≥1 hebra beta TM",
+        "n": 382
+      },
+      {
+        "clase": "membrana con PS",
+        "regla": "péptido señal y ≥1 hélice TM",
+        "n": 350
+      }
+    ],
+    "total_proteinas": 2499,
+    "secuencias": 30441,
+    "clusters_clase": {
+      "secretada/periplásmica": 559,
+      "OMP (barril beta)": 117,
+      "membrana con PS": 97
+    },
+    "clusters_conservacion": [
+      {
+        "tipo": "Core en ambos genogrupos (≥95%)",
+        "n": 181
+      },
+      {
+        "tipo": "Solo LF-89",
+        "n": 12
+      },
+      {
+        "tipo": "Solo EM-90",
+        "n": 13
+      },
+      {
+        "tipo": "Variable",
+        "n": 567
+      }
+    ],
+    "tabla": "results/surfaceome_psalmonis.csv"
+  }
 }

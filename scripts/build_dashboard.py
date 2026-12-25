@@ -172,6 +172,16 @@ def build(d: dict, offline: bool) -> str:
                       f'<span class="tag {"t1" if x["presente"] == "LF-89" else "t2"}">{esc(x["presente"])}</span>',
                       esc(x["ausente"])] for x in d["superficie_diferencial"]])
 
+    # Surfaceome
+    sf = d["surfaceome"]
+    sf_chart = hbars([(x["clase"], x["n"], f'{x["clase"]} ({x["regla"]}): {miles(x["n"])} proteínas distintas')
+                      for x in sf["proteinas"]], label_w=170)
+    cc = sf["clusters_conservacion"]
+    sf_bar = stacked([(x["tipo"], x["n"], c) for x, c in zip(cc, ("s3", "s1", "s2", "neutral"))])
+    sf_tab = table(["Clase", "Proteínas distintas", "Clusters"],
+                   [[esc(x["clase"]), miles(x["n"]), miles(sf["clusters_clase"][x["clase"]])] for x in sf["proteinas"]], (1, 2))
+    tabla_url = f'{repo}/blob/main/{sf["tabla"]}'
+
     # Co-folding
     cf = d["cofolding"]
     arms_tab = table(["Brazo", "Pares", "Semillas", "Predicciones", "Corridas", "Rol"],
@@ -207,7 +217,9 @@ def build(d: dict, offline: bool) -> str:
         df_aparentes=df["aparentes"], df_div=df["ortologos_divergentes"],
         df_reales=sum(df["reales"].values()), df_bar=df_bar, sup_tab=sup_tab,
         sup_desc=esc(d["superficie_descartados"]),
-        p_surface=pending(pend["surfaceome"]["titulo"], pend["surfaceome"]["texto"]),
+        sf_chart=sf_chart, sf_bar=sf_bar, sf_tab=sf_tab, sf_total=miles(sf["total_proteinas"]),
+        sf_seqs=miles(sf["secuencias"]), sf_clusters=miles(sum(x["n"] for x in cc)),
+        sf_tabla=esc(sf["tabla"]), sf_tabla_url=esc(tabla_url),
         p_receptores=pending(pend["receptores"]["titulo"], pend["receptores"]["texto"]),
         cf_estado=esc(cf["estado"]), arms_chart=arms_chart, arms_tab=arms_tab,
         cf_costo=esc(cf["costo_medido"]), cf_aviso=esc(cf["aviso_costo"]),
@@ -374,13 +386,25 @@ footer {{ margin-top: 40px; font-size: 13px; color: var(--text-muted); }}
 
 <section id="surfaceome">
   <h2>Surfaceome y secretoma</h2>
-  <p class="lede">Proteínas expuestas o secretadas del patógeno, que son el lado bacteriano del co-folding.</p>
+  <p class="lede">Proteínas expuestas o secretadas del patógeno, que son el lado bacteriano del co-folding. Localización predicha con TMbed sobre las {sf_seqs} secuencias distintas de los 93 proteomas RefSeq.</p>
+  <div class="grid2">
+    <div class="card panel">
+      <h3 style="margin-top:0">{sf_total} proteínas de superficie o secretadas</h3>
+      {sf_chart}
+      <details class="tv"><summary>Tabla</summary>{sf_tab}</details>
+    </div>
+    <div class="card panel">
+      <h3 style="margin-top:0">{sf_clusters} clusters de superficie por conservación</h3>
+      <p class="small">Cada cluster del pangenoma toma la clase mayoritaria de sus miembros. Los core en ambos genogrupos son el conjunto de partida del co-folding.</p>
+      {sf_bar}
+      <p class="note">Tabla de los clusters core y específicos: <a href="{sf_tabla_url}">{sf_tabla}</a>.</p>
+    </div>
+  </div>
   <div class="card panel">
     <h3 style="margin-top:0">Diferenciales de superficie que resisten la validación al 50%</h3>
     {sup_tab}
     <p class="note">{sup_desc}</p>
   </div>
-  {p_surface}
   {p_receptores}
 </section>
 
