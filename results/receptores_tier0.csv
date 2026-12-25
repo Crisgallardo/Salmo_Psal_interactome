@@ -1,0 +1,33 @@
+Entry,gen,proteina,familia,largo_aa,peptido_senal,transmembrana
+Q8HWJ0,UBA,MHC class I,MHC clase I,365,False,True
+A0A1S3RU58,cd74a,"CD74 molecule, major histocompatibility complex, class II invariant chain a",MHC clase II,274,False,True
+A0A1S3RSJ3,tlr1,Toll-like receptor 1,TLR,807,True,True
+A0ABM3F232,tlr2,Toll-like receptor 2,TLR,584,True,False
+A0A1S3RVH2,LOC106605325,Toll-like receptor 2 type-1,TLR,888,True,True
+F5B7Y4,,Toll-like receptor 22,TLR,918,True,True
+A0A1S3MAI0,LOC106571469,Toll-like receptor 5,TLR,879,True,True
+A0A1S3LGL6,tlr9,Toll-like receptor 9,TLR,1084,True,True
+A0A1S2WYV2,tlr9,Toll-like receptor 9 precursor,TLR,1074,True,True
+A0A1S3PUT7,LOC106587268,Cadherin-1,cadherina,881,True,True
+A0A1S3LU94,c3ar1,C3a anaphylatoxin chemotactic receptor,complemento (receptor/componente),364,False,True
+A0A1S3QRL5,LOC106595495,Complement C3,complemento (receptor/componente),1664,True,False
+A0A1S3SCJ5,LOC106608581,Complement component C1q receptor,complemento (receptor/componente),943,True,True
+A0ABM3DS32,LOC106583003,Complement decay-accelerating factor,complemento (receptor/componente),393,True,True
+A0A1S3MFD1,LOC106572353,Complement factor H,complemento (receptor/componente),406,True,False
+A0A1S3L9G8,LOC106565237,Integrin alpha-5,integrina,1062,True,True
+A0ABM3DYF7,LOC106586912,Integrin alpha-V,integrina,1049,True,True
+A0ABM3ENY6,LOC106602819,Integrin alpha-X,integrina,1219,True,True
+A0A1S3R8Y3,LOC106600995,C-type mannose receptor 2,lectina tipo C,1488,True,True
+A0A1S3LTT7,LOC106568508,Macrophage mannose receptor 1,lectina tipo C,2163,True,True
+A0ABM3CJY6,LOC106601627,Sialoadhesin,lectina tipo I / siglec,1099,False,True
+A0ABM3CVU6,LOC106569855,Mucin-17,mucina / glicoproteina de superficie,5538,True,True
+A0A1S3NXV2,LOC106582060,Macrophage receptor MARCO,receptor scavenger,445,False,True
+A0A1S3MAD4,LOC106571409,Scavenger receptor class A member 3,receptor scavenger,591,False,True
+A0A1S3MAC9,LOC106571406,Scavenger receptor class A member 5,receptor scavenger,498,False,True
+A0A1S3LTQ6,LOC100534606,Scavenger receptor class B member 1,receptor scavenger,510,False,True
+A0A1S3SZZ7,LOC106612859,Scavenger receptor class F member 1,receptor scavenger,953,True,True
+A0A1S3PGF9,LOC106585229,Scavenger receptor class F member 2,receptor scavenger,975,True,True
+A0ABM3CN32,stab1,Stabilin-1,receptor scavenger,2572,True,True
+A0A1S3SGH7,stab2,Stabilin-2,receptor scavenger,2547,True,True
+A0A1S3QWQ7,tfr1a,Transferrin receptor protein 1,transferrina / hierro,771,False,True
+A0ABM3F1Y7,tfr2,Transferrin receptor protein 2,transferrina / hierro,786,False,True
