@@ -18,16 +18,18 @@ Página de estado generada por [`scripts/build_dashboard.py`](scripts/build_dash
 desde [`dashboard/estado.json`](dashboard/estado.json), única fuente de sus cifras. Solo
 muestra resultados ya corridos; lo demás aparece como pendiente.
 
-Estado de la publicación (revisado el 2026-12-25):
+Estado de la publicación (revisado el 2026-12-25, 18:35 UTC):
 
 - [x] GitHub Pages activado en el repositorio.
-- [ ] **Source de Pages = GitHub Actions.** Hoy está en *Deploy from a branch*, por eso la
-      URL muestra este README y no el dashboard. Cambiarlo en
+- [x] Merge del PR del dashboard
+      ([#2](https://github.com/Crisgallardo/Salmo_Psal_interactome/pull/2)).
+- [x] El workflow `Dashboard (GitHub Pages)` construye y publica sin errores; la URL
+      muestra el dashboard.
+- [ ] **Source de Pages = GitHub Actions.** Sigue en *Deploy from a branch*: en cada push
+      a `main` corren dos publicaciones a la vez (la del README por Jekyll y la del
+      dashboard) y la que termina última queda en la URL. Cambiarlo en
       [Settings → Pages](https://github.com/Crisgallardo/Salmo_Psal_interactome/settings/pages).
-- [ ] Merge del PR del dashboard
-      ([#2](https://github.com/Crisgallardo/Salmo_Psal_interactome/pull/2)), que trae el
-      workflow `.github/workflows/pages.yml`. Al integrarse, el workflow construye y
-      publica la página; también se puede lanzar a mano desde la pestaña Actions.
+      Si la URL vuelve a mostrar el README, relanzar el workflow desde la pestaña Actions.
 
 ## Estructura
 
