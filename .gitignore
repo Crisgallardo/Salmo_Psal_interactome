@@ -41,3 +41,6 @@ venv/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Dashboard construido
+_site/

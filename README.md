@@ -5,6 +5,8 @@ orientado a priorizar candidatos para el desarrollo de una vacuna recombinante e
 
 ## Estado
 
+📊 **Dashboard:** https://crisgallardo.github.io/Salmo_Psal_interactome/ (fuente en [`dashboard/`](dashboard/)).
+
 🚧 **En planificación.** Aún no hay datos ni resultados. El plan metodológico está pendiente;
 ver [`docs/estado.md`](docs/estado.md) para las decisiones y preguntas abiertas.
 
