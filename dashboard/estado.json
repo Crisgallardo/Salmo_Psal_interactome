@@ -5,7 +5,7 @@
   "resumen": "Screening estructural de antígenos de <i>Piscirickettsia salmonis</i> para una vacuna recombinante en <i>Salmo salar</i>: pangenoma de los genogrupos LF-89 y EM-90, surfaceome y secretoma del patógeno, co-folding con Boltz-2 contra receptores inmunes y de adhesión del salmón, y priorización por un score compuesto.",
   "actualizado": "2026-12-25",
   "computo": "Local + Modal (Boltz-2, TMbed)",
-  "protocolo_url": "https://github.com/Crisgallardo/Salmo_Psal_interactome/tree/main/docs",
+  "protocolo_url": "https://github.com/Crisgallardo/Salmo_Psal_interactome/blob/main/docs/protocolo_computacional.md",
   "repo_url": "https://github.com/Crisgallardo/Salmo_Psal_interactome",
   "tiles": [
     {
@@ -32,6 +32,11 @@
       "label": "Surfaceome + secretoma",
       "valor": "773",
       "sub": "clusters de superficie · 181 core en ambos genogrupos"
+    },
+    {
+      "label": "Receptores del salmón",
+      "valor": "216",
+      "sub": "curados de 90.179 entradas UniProt · panel tier-0 de 32"
     },
     {
       "label": "Pares co-plegados",
@@ -72,6 +77,10 @@
     [
       "La anotación funcional no alcanza.",
       "El 49,9% de los clusters del pangenoma son proteínas hipotéticas; por eso el peso de la priorización recae en la estructura y el co-folding."
+    ],
+    [
+      "El panel tier-0 deja el co-folding en 5.792 pares.",
+      "32 receptores con evidencia publicada frente a bacterias Gram negativas × 181 antígenos core, en vez de los 39.096 pares de los 216 receptores curados."
     ]
   ],
   "fases": [
@@ -113,9 +122,9 @@
     {
       "num": "2",
       "titulo": "Receptores del salmón y filtro por expresión",
-      "estado": "todo",
-      "texto": "Proteoma Ssal_v3.1, curación de receptores inmunes y de adhesión, filtrados por las tablas de expresión del investigador.",
-      "detalle": "TLRs, lectinas tipo C, integrinas, receptores scavenger, del complemento y MHC I/II. Esperando las tablas de single-cell y transcriptómica de tejidos durante la infección."
+      "estado": "in_progress",
+      "texto": "216 receptores curados y un panel tier-0 de 32 por literatura; falta el filtro por las tablas de expresión.",
+      "detalle": "UniProt taxón 8030 (90.179 entradas, 161 en Swiss-Prot) → filtro GO/familia y membrana plasmática (1.501) → péptido señal o TM, sin cadherinas salvo E-cadherina, sin fragmentos, parálogos colapsados → 216. Integrinas beta-1 y beta-3 truncadas en UniProt: tomar de Ssal_v3.1."
     },
     {
       "num": "3",
@@ -220,9 +229,9 @@
     "brazos": [
       {
         "brazo": "Cribado",
-        "pares": 6000,
+        "pares": 5792,
         "semillas": 1,
-        "rol": "Surfaceome/secretoma (desde los 181 clusters core) × receptores del salmón, sobre dominios"
+        "rol": "181 antígenos core × 32 receptores tier-0, sobre dominios"
       },
       {
         "brazo": "Confirmación",
@@ -243,8 +252,8 @@
   "pendientes": [
     {
       "id": "receptores",
-      "titulo": "Receptores del salmón expresados",
-      "texto": "Aparece cuando se carguen las tablas de expresión y se cure la lista de receptores (paso 2)."
+      "titulo": "Filtro por expresión de los receptores",
+      "texto": "Aparece cuando se carguen las tablas de single-cell y de tejidos durante la infección; ese filtro decide el corte final del panel."
     },
     {
       "id": "cofold",
@@ -282,7 +291,7 @@
   ],
   "decisiones_abiertas": [
     "Ajustar el diseño escalonado del co-folding para que quepa en el tope de 900 USD, una vez medido el costo real por par con dominios.",
-    "Qué receptores del salmón entran al co-folding, según las tablas de expresión que faltan por cargar.",
+    "Corte final del panel de receptores según las tablas de expresión que faltan por cargar (hoy el tier-0 es por literatura).",
     "Cuánto peso dar a los epítopos T, sin predictores validados para MHC de salmón."
   ],
   "decisiones_resueltas": [
@@ -336,5 +345,97 @@
       }
     ],
     "tabla": "results/surfaceome_psalmonis.csv"
+  },
+  "receptores": {
+    "embudo": [
+      [
+        "UniProt S. salar (taxón 8030)",
+        90179
+      ],
+      [
+        "Filtro GO/familia + membrana plasmática",
+        1501
+      ],
+      [
+        "Péptido señal o segmento TM",
+        1359
+      ],
+      [
+        "Sin cadherinas (salvo E-cadherina)",
+        825
+      ],
+      [
+        "Sin no caracterizadas ni fragmentos",
+        824
+      ],
+      [
+        "Parálogos colapsados",
+        224
+      ],
+      [
+        "Receptores curados",
+        216
+      ],
+      [
+        "Panel tier-0 (literatura)",
+        32
+      ]
+    ],
+    "tier0": [
+      [
+        "receptor scavenger",
+        8,
+        "MARCO, SR-A3, SR-A5, SR-BI, SCARF1, SCARF2, estabilina-1 y -2"
+      ],
+      [
+        "TLR",
+        7,
+        "TLR1, TLR2, TLR2 tipo-1, TLR5, TLR9, TLR22"
+      ],
+      [
+        "complemento",
+        5,
+        "C3, C3aR, receptor de C1q, factor H, DAF/CD55"
+      ],
+      [
+        "integrina",
+        3,
+        "alfa-5, alfa-V, alfa-X"
+      ],
+      [
+        "lectina tipo C",
+        2,
+        "receptor de manosa de macrófago 1 y 2"
+      ],
+      [
+        "transferrina",
+        2,
+        "TfR1, TfR2"
+      ],
+      [
+        "MHC",
+        2,
+        "clase I (UBA), CD74"
+      ],
+      [
+        "siglec",
+        1,
+        "sialoadhesina"
+      ],
+      [
+        "cadherina",
+        1,
+        "cadherina-1"
+      ],
+      [
+        "mucina",
+        1,
+        "mucina-17"
+      ]
+    ],
+    "tablas": [
+      "results/receptores_curados.csv",
+      "results/receptores_tier0.csv"
+    ]
   }
 }

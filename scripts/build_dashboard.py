@@ -182,6 +182,13 @@ def build(d: dict, offline: bool) -> str:
                    [[esc(x["clase"]), miles(x["n"]), miles(sf["clusters_clase"][x["clase"]])] for x in sf["proteinas"]], (1, 2))
     tabla_url = f'{repo}/blob/main/{sf["tabla"]}'
 
+    # Receptores del salmón
+    rc = d["receptores"]
+    rc_embudo = table(["Etapa", "Entradas"], [[esc(a), miles(n)] for a, n in rc["embudo"]], (1,))
+    rc_chart = hbars([(f, n, f"{f}: {n} · {ej}") for f, n, ej in rc["tier0"]], label_w=150, bar_h=18, gap=6)
+    rc_tab = table(["Familia", "n", "Ejemplos"], [[esc(f), n, esc(ej)] for f, n, ej in rc["tier0"]], (1,))
+    rc_links = " · ".join(f'<a href="{repo}/blob/main/{esc(t)}">{esc(t)}</a>' for t in rc["tablas"])
+
     # Co-folding
     cf = d["cofolding"]
     arms_tab = table(["Brazo", "Pares", "Semillas", "Predicciones", "Corridas", "Rol"],
@@ -220,6 +227,7 @@ def build(d: dict, offline: bool) -> str:
         sf_chart=sf_chart, sf_bar=sf_bar, sf_tab=sf_tab, sf_total=miles(sf["total_proteinas"]),
         sf_seqs=miles(sf["secuencias"]), sf_clusters=miles(sum(x["n"] for x in cc)),
         sf_tabla=esc(sf["tabla"]), sf_tabla_url=esc(tabla_url),
+        rc_embudo=rc_embudo, rc_chart=rc_chart, rc_tab=rc_tab, rc_links=rc_links,
         p_receptores=pending(pend["receptores"]["titulo"], pend["receptores"]["texto"]),
         cf_estado=esc(cf["estado"]), arms_chart=arms_chart, arms_tab=arms_tab,
         cf_costo=esc(cf["costo_medido"]), cf_aviso=esc(cf["aviso_costo"]),
@@ -341,7 +349,7 @@ footer {{ margin-top: 40px; font-size: 13px; color: var(--text-muted); }}
   <p>{resumen}</p>
   <div class="updated">Datos al {actualizado} · página construida {built}{commit} · {computo}</div>
   <div class="nav">Ir a: <a href="#fases">Etapas</a> · <a href="#genogrupos">Genogrupos</a> · <a href="#pangenoma">Pangenoma</a> ·
-    <a href="#surfaceome">Surfaceome</a> · <a href="#cofolding">Co-folding</a> · <a href="#candidatos">Candidatos</a> ·
+    <a href="#surfaceome">Surfaceome</a> · <a href="#receptores">Receptores</a> · <a href="#cofolding">Co-folding</a> · <a href="#candidatos">Candidatos</a> ·
     <a href="#decisiones">Decisiones</a></div>
 </header>
 
@@ -404,6 +412,23 @@ footer {{ margin-top: 40px; font-size: 13px; color: var(--text-muted); }}
     <h3 style="margin-top:0">Diferenciales de superficie que resisten la validación al 50%</h3>
     {sup_tab}
     <p class="note">{sup_desc}</p>
+  </div>
+</section>
+
+<section id="receptores">
+  <h2>Receptores del salmón</h2>
+  <p class="lede">Lado del hospedador: receptores inmunes y de adhesión expuestos al exterior, curados desde UniProt. Casi toda la anotación del salmón es automática (161 de 90.179 entradas revisadas).</p>
+  <div class="grid2">
+    <div class="card panel">
+      <h3 style="margin-top:0">Embudo de curación</h3>
+      {rc_embudo}
+    </div>
+    <div class="card panel">
+      <h3 style="margin-top:0">Panel tier-0 por familia (32 receptores)</h3>
+      {rc_chart}
+      <details class="tv"><summary>Tabla</summary>{rc_tab}</details>
+      <p class="note">Tablas: {rc_links}.</p>
+    </div>
   </div>
   {p_receptores}
 </section>
