@@ -42,3 +42,5 @@ venv/
 .DS_Store
 Thumbs.db
 !results/surfaceome_psalmonis.csv
+!results/receptores_curados.csv
+!results/receptores_tier0.csv

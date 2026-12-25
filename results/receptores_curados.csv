@@ -1,0 +1,217 @@
+Entry,gen,proteina,familia,largo_aa,peptido_senal,transmembrana
+Q8HWJ0,UBA,MHC class I,MHC clase I,365,False,True
+D0UGC7,Sasa-UGA,MHC class I antigen,MHC clase I,363,False,True
+Q2QEI2,Sasa-ZE,MHC class I antigene,MHC clase I,336,True,True
+Q31589,Mhc-Sasa,MHC class II,MHC clase I;MHC clase II,257,True,True
+M4VHR5,daa,MHC class II alpha,MHC clase I;MHC clase II,235,True,True
+V9NBR7,DCB,MHC class II antigen,MHC clase I;MHC clase II,252,False,True
+B2XBN9,Sasa-DBA,MHC class II antigen alpha chain,MHC clase I;MHC clase II,242,False,True
+A0A1S3RU58,cd74a,"CD74 molecule, major histocompatibility complex, class II invariant chain a isoform X1",MHC clase II,274,False,True
+A0A1S3RXU8,LOC106605509,LOW QUALITY PROTEIN: toll-like receptor 13,TLR,950,False,True
+W8WJD8,TLR,TLR18 protein,TLR,898,True,True
+W8W3N8,TLR,TLR19 protein,TLR,972,True,True
+W8W3S0,TLR,TLR20a protein,TLR,1027,True,True
+W8W3P2,TLR,TLR20b (S) protein,TLR,536,True,False
+W8W3P0,TLR,TLR20d protein,TLR,941,True,True
+W8W3N9,TLR,TLR21 protein,TLR,975,True,True
+A0A1S3Q1K8,LOC106588859,TLR4 interactor with leucine rich repeats,TLR,864,True,True
+A0A1S2X7V5,LOC100302030,TLR8-like precursor,TLR,1035,True,True
+C4NAT1,,TLR8-like protein,TLR,1035,True,True
+A0A1S3RSJ3,tlr1,Toll-like receptor 1,TLR,807,True,True
+A0ABM3EV18,LOC106573839,Toll-like receptor 12,TLR,926,True,True
+A0A1S3RDW3,LOC106602030,Toll-like receptor 13,TLR,1027,True,True
+A0ABM3F232,tlr2,Toll-like receptor 2,TLR,584,True,False
+A0A1S3RVH2,LOC106605325,Toll-like receptor 2 type-1,TLR,888,True,True
+A0A1S3NQL8,LOC106580799,Toll-like receptor 2 type-2,TLR,898,True,True
+F5B7Y4,,Toll-like receptor 22,TLR,918,True,True
+Q2A132,tlr22a,Toll-like receptor 22a,TLR,971,False,True
+B5X405,TLR22B,Toll-like receptor 22b,TLR,962,True,True
+A0A1S3RFT8,tlr3,Toll-like receptor 3,TLR,913,True,True
+A0A1S3MAI0,LOC106571469,Toll-like receptor 5,TLR,879,True,True
+A0A1S3PQQ7,tlr7,Toll-like receptor 7,TLR,1063,True,True
+A0A1S3KYM0,LOC106563113,Toll-like receptor 8,TLR,1036,True,True
+S0F0N4,TLR8a2,Toll-like receptor 8a2,TLR,1035,True,True
+S0F1A6,TLR8b1,Toll-like receptor 8b1,TLR,1034,True,True
+S0F1D1,TLR8b2,Toll-like receptor 8b2,TLR,1036,True,True
+A0A1S3LGL6,tlr9,Toll-like receptor 9 isoform X1,TLR,1084,True,True
+A0A1S2WYV2,tlr9,Toll-like receptor 9 precursor,TLR,1074,True,True
+A0A1S3PUT7,LOC106587268,Cadherin-1,cadherina,881,True,True
+A0A1S3RQX2,LOC106604502,Protocadherin-1 isoform X1,cadherina,1256,False,True
+A0A1S3LU94,c3ar1,C3a anaphylatoxin chemotactic receptor,complemento (receptor/componente),364,False,True
+A0A1S2X3B5,c1qa,Complement C1q subcomponent subunit A precursor,complemento (receptor/componente),247,True,False
+B5X3K9,C1QC,Complement C1q subcomponent subunit C,complemento (receptor/componente),247,True,False
+A0A1S3QRL5,LOC106595495,Complement C3,complemento (receptor/componente),1664,True,False
+A0ABM3EVL7,LOC106573398,Complement C4,complemento (receptor/componente),1724,True,False
+A0A1S3NRS7,LOC106581002,Complement C4-B,complemento (receptor/componente),1716,True,False
+A0A1S3SCJ5,LOC106608581,Complement component C1q receptor,complemento (receptor/componente),943,True,True
+C0H9G0,CO6,Complement component C6,complemento (receptor/componente),940,True,False
+A0A1S2X5B6,c6.2,Complement component C6 precursor,complemento (receptor/componente),940,True,False
+A0A1S2X0V8,c7a,Complement component C7,complemento (receptor/componente),845,True,False
+A0A1S3LZ65,c8a,Complement component C8 alpha chain,complemento (receptor/componente),615,True,False
+B9EM38,CO8G,Complement component C8 gamma chain,complemento (receptor/componente),221,True,False
+A0A1S2X5I1,c8g,Complement component C8 gamma chain precursor,complemento (receptor/componente),221,True,False
+A0A1S3LT49,c9,Complement component C9,complemento (receptor/componente),602,True,False
+A0ABM3DS32,LOC106583003,Complement decay-accelerating factor isoform X1,complemento (receptor/componente),393,True,True
+A0A1S3MFD1,LOC106572353,Complement factor H,complemento (receptor/componente),406,True,False
+A0A1S3SRR1,LOC106611382,LOW QUALITY PROTEIN: complement component C1q receptor-like,complemento (receptor/componente),496,True,False
+A0ABM3DC40,c1r,complement subcomponent C1r (EC 3.4.21.41),complemento (receptor/componente),707,True,False
+A0ABM3DU62,LOC106584732,Disintegrin and metalloproteinase domain-containing protein 10 (EC 3.4.24.81) (Kuzbanian protein homolog),integrina,931,True,True
+A0A1S3S5D0,LOC106607274,Disintegrin and metalloproteinase domain-containing protein 11 isoform X1,integrina,815,False,True
+A0ABM3DE78,LOC106577343,Disintegrin and metalloproteinase domain-containing protein 12,integrina,1028,True,True
+A0ABM3DHT9,LOC106580111,Disintegrin and metalloproteinase domain-containing protein 15 isoform X1,integrina,1011,True,True
+A0A1S3SMZ9,LOC106610723,Disintegrin and metalloproteinase domain-containing protein 17 isoform X1,integrina,863,True,True
+A0ABM3F9Y5,LOC106612150,Disintegrin and metalloproteinase domain-containing protein 19 isoform X1,integrina,1061,False,True
+A0ABM3D6N6,LOC106576002,Disintegrin and metalloproteinase domain-containing protein 22 isoform X1,integrina,952,True,True
+A0A1S3PM83,LOC106586256,Disintegrin and metalloproteinase domain-containing protein 23 isoform X1,integrina,785,True,True
+A0A1S3NPI1,adam28,Disintegrin and metalloproteinase domain-containing protein 28 isoform X1,integrina,461,False,True
+A0ABM3F292,adam19a,Disintegrin and metalloproteinase domain-containing protein 33 isoform X1,integrina,1048,False,True
+A0A1S3NH23,LOC106579287,Disintegrin and metalloproteinase domain-containing protein 8 isoform X1,integrina,905,True,True
+A0ABM3CB16,LOC106613909,Disintegrin and metalloproteinase domain-containing protein 9 isoform X1,integrina,844,True,True
+A0A1S3KTB9,LOC106561820,Integrin alpha-1,integrina,1188,True,True
+A0ABM3D864,LOC106595728,Integrin alpha-10,integrina,1170,True,True
+A0ABM3CG12,LOC106591088,Integrin alpha-11,integrina,1191,True,True
+A0ABM3DW30,LOC106585965,Integrin alpha-2,integrina,1193,True,True
+A0ABM3EIS0,LOC106600863,Integrin alpha-3,integrina,1065,True,True
+A0A1S3NGB2,itga3b,Integrin alpha-3b,integrina,1051,True,True
+A0A1S3MUJ0,LOC106575134,Integrin alpha-4 isoform X1,integrina,1082,True,True
+A0A1S3L9G8,LOC106565237,Integrin alpha-5,integrina,1062,True,True
+A0A1S3NW76,LOC106581763,Integrin alpha-6 isoform X1,integrina,1093,True,True
+A0ABM3DQE9,LOC106583707,Integrin alpha-7 isoform X1,integrina,1126,False,True
+A0ABM3DHN0,itga8,Integrin alpha-8,integrina,1057,True,True
+A0ABM3FBT7,LOC106610997,Integrin alpha-9,integrina,1031,True,True
+A0A1S3SZN4,itgae.2,Integrin alpha-E,integrina,1102,False,True
+A0A1S3S6C4,LOC106607455,Integrin alpha-IIb,integrina,1060,False,True
+A0A1S3PWZ1,LOC106588086,Integrin alpha-L isoform X1,integrina,1196,True,True
+A0ABM3DYF7,LOC106586912,Integrin alpha-V,integrina,1049,True,True
+A0ABM3ENY6,LOC106602819,Integrin alpha-X isoform X1,integrina,1219,True,True
+A0A1S3Q4Y1,LOC106589476,Integrin beta,integrina,2008,True,True
+C0PUP8,ITB1,Integrin beta-1,integrina,360,False,True
+B5XEH9,ITB3,Integrin beta-3,integrina,131,True,False
+A0A1S3NV28,itgbl1,Integrin beta-like protein 1,integrina,485,True,False
+A0A1S3Q6F4,itga9,LOW QUALITY PROTEIN: integrin alpha-9,integrina,1030,True,True
+A0ABM3CKY2,LOC106564936,LOW QUALITY PROTEIN: integrin alpha-L,integrina,1207,True,True
+A0ABM3EUJ9,LOC106605836,C-type lectin domain family 1 member B isoform X1,lectina tipo C,302,False,True
+A0ABM3F802,LOC106611039,C-type lectin domain family 10 member A isoform X1,lectina tipo C,320,False,True
+A0A1S3S8H7,clec11a,C-type lectin domain family 11 member A,lectina tipo C,267,True,False
+A0ABM3E9E9,LOC106569656,C-type lectin domain family 12 member B isoform X3,lectina tipo C,378,False,True
+A0A1S3KUX2,LOC106562265,C-type lectin domain family 18 member A,lectina tipo C,444,True,False
+A0ABM3EM76,LOC106601975,C-type lectin domain family 19 member A,lectina tipo C,189,True,False
+A0A1S3QCN5,LOC106591080,C-type lectin domain family 20 member A isoform X1,lectina tipo C,348,True,False
+A0A1S3MKZ5,LOC106573404,C-type lectin domain family 4 member A isoform X2,lectina tipo C,177,False,True
+A0ABM3E8R1,LOC123732130,C-type lectin domain family 4 member D isoform X1,lectina tipo C,305,False,True
+A0A1S3RH44,LOC106602773,C-type lectin domain family 4 member E isoform X1,lectina tipo C,349,False,True
+A0A1S3SLT5,LOC106610444,C-type lectin domain family 4 member F-like isoform X1,lectina tipo C,297,False,True
+A0A1S3SPR8,LOC106611038,C-type lectin domain family 4 member G isoform X1,lectina tipo C,341,False,True
+A0ABM3ECH2,LOC123733390,C-type lectin domain family 4 member K-like isoform X1,lectina tipo C,338,False,True
+A0ABM3EEQ6,LOC123739010,C-type lectin domain family 4 member M isoform X2,lectina tipo C,423,False,True
+A0ABM3ENT7,LOC106602772,C-type lectin domain family 6 member A,lectina tipo C,315,False,True
+A0ABM3F5I2,LOC106602216,C-type lectin domain-containing protein,lectina tipo C,1452,False,True
+A0A1S3R8Y3,LOC106600995,C-type mannose receptor 2 isoform X1,lectina tipo C,1488,True,True
+A0ABM3D1A6,LOC106592450,Collectin-10 isoform X1,lectina tipo C,278,True,False
+A0A1S3LBU4,LOC106565612,Collectin-11,lectina tipo C,277,True,False
+A0ABM3CVG3,LOC106592074,Collectin-12,lectina tipo C,879,False,True
+A0ABM3CT58,LOC123726642,LOW QUALITY PROTEIN: macrophage mannose receptor 1-like,lectina tipo C,1449,True,True
+A0A1S3LTT7,LOC106568508,Macrophage mannose receptor 1,lectina tipo C,2163,True,True
+A0ABM3CJY6,LOC106601627,Sialoadhesin,lectina tipo I / siglec,1099,False,True
+A0A1S3KSB6,LOC106561859,"Beta-1,3-galactosyl-O-glycosyl-glycoprotein beta-1,6-N-acetylglucosaminyltransferase 3 (EC 2.4.1.102) (EC 2.4.1.148) (EC 2.4.1.150) (C2GnT-mucin type)",mucina / glicoproteina de superficie,445,False,True
+A0A1S3M6J3,cd164l2,CD164 sialomucin-like 2 protein,mucina / glicoproteina de superficie,150,True,True
+A0ABM3DKU7,mcamb,Cell surface glycoprotein MUC18 isoform X1,mucina / glicoproteina de superficie,647,True,True
+A0ABM3CLH7,LOC106565164,Mucin-12-like isoform X2,mucina / glicoproteina de superficie,454,True,True
+A0ABM3DIB8,muc13b,Mucin-13b isoform X1,mucina / glicoproteina de superficie,592,True,True
+A0ABM3CVU6,LOC106569855,Mucin-17,mucina / glicoproteina de superficie,5538,True,True
+A0ABM3EEG2,LOC123738737,Mucin-2-like,mucina / glicoproteina de superficie,2341,False,True
+A0A1S3LE35,LOC106565917,Mucin-3A,mucina / glicoproteina de superficie,2306,False,True
+A0A1S3PZI0,LOC106588523,Mucin-5AC-like,mucina / glicoproteina de superficie,1057,False,True
+A0ABM3CLI3,LOC106565164,Mucin-6-like isoform X1,mucina / glicoproteina de superficie,455,True,True
+A0A1S3S9F6,LOC106607963,Sialomucin core protein 24 isoform X1,mucina / glicoproteina de superficie,194,True,True
+A0A1S3NHM1,ccr10,C-C chemokine receptor type 10,receptor de quimioquina/citoquina,461,False,True
+C0HAT4,CCR3,C-C chemokine receptor type 3,receptor de quimioquina/citoquina,371,False,True
+A0A1S2WZY6,ccr6,C-C chemokine receptor type 6,receptor de quimioquina/citoquina,392,False,True
+B5X4A3,CCR9,C-C chemokine receptor type 9,receptor de quimioquina/citoquina,368,False,True
+A0ABM3CSP5,ccr9a,C-C chemokine receptor type 9a isoform X1,receptor de quimioquina/citoquina,373,False,True
+A0A1S3NX06,cxcr2,C-X-C chemokine receptor type 1,receptor de quimioquina/citoquina,362,False,True
+A0A1S3RX60,LOC106605567,C-X-C chemokine receptor type 3 (Interferon-inducible protein 10 receptor),receptor de quimioquina/citoquina,377,False,True
+A0A1S2X623,cxcr4,C-X-C chemokine receptor type 4,receptor de quimioquina/citoquina,362,False,True
+A0A1S3T393,cxcr5,C-X-C chemokine receptor type 5,receptor de quimioquina/citoquina,340,False,True
+A0A1S2X6S0,ccr12a,Chemokine (C-C motif) receptor 12a,receptor de quimioquina/citoquina,371,False,True
+A0A1S3NX31,LOC106581895,Interferon alpha/beta receptor 1a isoform X1,receptor de quimioquina/citoquina,405,True,True
+A0ABM2BHU9,ifngr1l1,Interferon gamma receptor 1-like 1,receptor de quimioquina/citoquina,419,False,True
+A0ABM3E4C6,ifngr1l2,Interferon gamma receptor 1-like 2 isoform X1,receptor de quimioquina/citoquina,345,False,True
+A0ABM2BHW2,ifngr1l2,Interferon gamma receptor 1-like 2 precursor,receptor de quimioquina/citoquina,402,True,True
+A0ABM2BI15,ifngr1a,Interferon gamma receptor 1a precursor,receptor de quimioquina/citoquina,412,True,True
+A0ABM2BIH7,ifngr1b,Interferon gamma receptor 1b precursor,receptor de quimioquina/citoquina,415,True,True
+A0A088N5X4,ifngr2a,Interferon gamma receptor 2a precursor,receptor de quimioquina/citoquina,209,True,True
+Q70YG5,il-1racp,Interleukin 1 receptor accessory protein,receptor de quimioquina/citoquina,568,True,True
+A0A1S2WYM0,il-1racp,Interleukin 1 receptor accessory protein precursor,receptor de quimioquina/citoquina,568,True,True
+A0A240G066,,Interleukin 13 receptor alpha 1A,receptor de quimioquina/citoquina,415,True,True
+A0A240G067,,Interleukin 13 receptor alpha 1B,receptor de quimioquina/citoquina,307,False,True
+A0A240G068,,Interleukin 13 receptor alpha 2A,receptor de quimioquina/citoquina,404,True,True
+A0A1S3S5V0,il21r.1,"Interleukin 21 receptor, tandem duplicate 1 isoform X1",receptor de quimioquina/citoquina,560,False,True
+A0A240G064,,Interleukin 4 receptor alpha 1,receptor de quimioquina/citoquina,667,True,True
+A0ABM3D8I5,LOC106575569,Interleukin-1 receptor accessory protein-like 1 isoform X1,receptor de quimioquina/citoquina,720,True,True
+A0ABM3D525,LOC106574938,Interleukin-1 receptor accessory protein-like 1-B isoform X1,receptor de quimioquina/citoquina,720,True,True
+A0A1S3NZ22,LOC106582258,Interleukin-1 receptor type 1,receptor de quimioquina/citoquina,621,True,True
+Q8QFN4,IL-1RL,Interleukin-1 receptor type I (Interleukin-1 receptor-like protein),receptor de quimioquina/citoquina,571,True,True
+A0ABM3DWJ3,il1r2,Interleukin-1 receptor type II isoform X1,receptor de quimioquina/citoquina,480,False,True
+A0A1S2X5C9,il1r2,Interleukin-1 receptor type II precursor,receptor de quimioquina/citoquina,441,True,True
+A0A1S3PMI2,LOC106586275,Interleukin-1 receptor-like 1,receptor de quimioquina/citoquina,590,True,True
+A0ABM3DPF1,LOC123723840,Interleukin-1 receptor-like 2,receptor de quimioquina/citoquina,128,False,True
+A0A1S3PPA4,il-1rl,Interleukin-1 receptor-like protein isoform X2,receptor de quimioquina/citoquina,505,False,True
+A0A1S2WZ43,il-1rl,Interleukin-1 receptor-like protein precursor,receptor de quimioquina/citoquina,571,True,True
+B5X649,I10R2,Interleukin-10 receptor beta chain,receptor de quimioquina/citoquina,345,True,True
+A0A1S3MUL3,LOC106575150,Interleukin-10 receptor subunit beta,receptor de quimioquina/citoquina,349,True,True
+A0ABM2BIP8,ifngr2b,Interleukin-10 receptor subunit beta-like precursor,receptor de quimioquina/citoquina,318,True,True
+A0A1S3MHH7,LOC106572564,Interleukin-11 receptor subunit alpha,receptor de quimioquina/citoquina,459,True,True
+C0H8Y1,I12R2,Interleukin-12 receptor beta-2 chain,receptor de quimioquina/citoquina,835,True,True
+A0ABM3C995,il12rb2,Interleukin-12 receptor subunit beta-2 isoform X1,receptor de quimioquina/citoquina,835,True,True
+A0A1S2X7X1,il12rb2,Interleukin-12 receptor subunit beta-2 precursor,receptor de quimioquina/citoquina,835,True,True
+B5X2U2,I13R2,Interleukin-13 receptor alpha-2 chain,receptor de quimioquina/citoquina,395,True,True
+A0A1S2X1G7,il13ra1,Interleukin-13 receptor subunit alpha-1 precursor,receptor de quimioquina/citoquina,395,True,True
+A0A1S3RIZ7,LOC106603109,Interleukin-13 receptor subunit alpha-2 isoform X1,receptor de quimioquina/citoquina,456,False,True
+A0A1S3SG99,LOC106609274,Interleukin-15 receptor subunit alpha isoform X1,receptor de quimioquina/citoquina,283,True,True
+C0H963,I17RA,Interleukin-17 receptor A,receptor de quimioquina/citoquina,979,True,True
+A0A1S2X676,i17ra,Interleukin-17 receptor A precursor,receptor de quimioquina/citoquina,979,True,True
+A0A1S3LHL4,il17rb,Interleukin-17 receptor B isoform X1,receptor de quimioquina/citoquina,431,True,True
+A0A1S3LH69,LOC106566619,Interleukin-17 receptor C isoform X1,receptor de quimioquina/citoquina,837,True,True
+A0ABM3DQS7,il17rd,Interleukin-17 receptor D,receptor de quimioquina/citoquina,784,True,True
+A0A1S3MCS6,LOC106571879,Interleukin-17 receptor E-like,receptor de quimioquina/citoquina,794,True,True
+A0ABM3D9G3,LOC106595009,Interleukin-18 receptor 1,receptor de quimioquina/citoquina,559,True,True
+A0ABM3D5Z4,LOC106591402,Interleukin-18 receptor accessory protein-like isoform X1,receptor de quimioquina/citoquina,668,False,True
+A0ABM3E0A8,LOC106564380,Interleukin-2 receptor subunit beta isoform X1,receptor de quimioquina/citoquina,698,True,True
+C0HB86,I20RA,Interleukin-20 receptor alpha chain,receptor de quimioquina/citoquina,604,True,True
+A0A1S2X276,i20ra,Interleukin-20 receptor alpha chain precursor,receptor de quimioquina/citoquina,269,True,True
+A0A1S3S8B3,il20ra,Interleukin-20 receptor subunit alpha,receptor de quimioquina/citoquina,604,True,True
+A0ABM3CT73,crfb16,Interleukin-20 receptor subunit beta isoform X2,receptor de quimioquina/citoquina,300,False,True
+A0ABM3EJ22,LOC106601102,Interleukin-21 receptor,receptor de quimioquina/citoquina,528,True,True
+A0A1S3M9H9,LOC106571364,Interleukin-22 receptor subunit alpha-1 isoform X1,receptor de quimioquina/citoquina,621,True,True
+A0A1S3Q3G6,il22ra2,Interleukin-22 receptor subunit alpha-2,receptor de quimioquina/citoquina,231,True,False
+A0A1S3T6P3,il23r,Interleukin-23 receptor,receptor de quimioquina/citoquina,901,True,True
+A0A1S3S697,LOC106607440,Interleukin-3 receptor class 2 subunit beta isoform X3,receptor de quimioquina/citoquina,829,False,True
+C0HAA1,IL31R,Interleukin-31 receptor A,receptor de quimioquina/citoquina,830,True,True
+A0A1S2X7Y8,il31r,Interleukin-31 receptor A precursor,receptor de quimioquina/citoquina,830,True,True
+A0ABM3CMU9,LOC106567650,Interleukin-31 receptor subunit alpha isoform X2,receptor de quimioquina/citoquina,694,False,True
+A0A1S3R9I1,il4ra,Interleukin-4 receptor alpha chain isoform X1,receptor de quimioquina/citoquina,667,True,True
+A0A1S2X1A7,il4ra,Interleukin-4 receptor alpha chain precursor,receptor de quimioquina/citoquina,667,True,True
+A0ABM3DEX3,LOC106577667,Interleukin-5 receptor subunit alpha isoform X1,receptor de quimioquina/citoquina,415,True,True
+C0H9Y8,IL6RA,Interleukin-6 receptor subunit alpha,receptor de quimioquina/citoquina,791,True,True
+A0A1S2X5M0,il6ra,Interleukin-6 receptor subunit alpha precursor,receptor de quimioquina/citoquina,768,True,True
+A0A1S3KYR2,LOC106562893,Interleukin-6 receptor subunit beta isoform X1,receptor de quimioquina/citoquina,923,False,True
+A0A1S3LS12,LOC106568165,Interleukin-7 receptor subunit alpha isoform X1,receptor de quimioquina/citoquina,423,True,True
+A0A1S3NGW5,LOC106579378,Interleukin-9 receptor isoform X2,receptor de quimioquina/citoquina,408,False,True
+A0ABM3CR12,LOC106566621,LOW QUALITY PROTEIN: interleukin-17 receptor C-like,receptor de quimioquina/citoquina,731,True,True
+A0A1S3RTH5,il1rapl2,X-linked interleukin-1 receptor accessory protein-like 2,receptor de quimioquina/citoquina,688,True,True
+A0ABM3DLK6,LOC106581030,LOW QUALITY PROTEIN: scavenger receptor class F member 1,receptor scavenger,950,True,True
+A0A1S3NXV2,LOC106582060,Macrophage receptor MARCO isoform X1 (Macrophage receptor MARCO isoform X2),receptor scavenger,445,False,True
+A0A1S3MAD4,LOC106571409,Scavenger receptor class A member 3,receptor scavenger,591,False,True
+A0A1S3MAC9,LOC106571406,Scavenger receptor class A member 5,receptor scavenger,498,False,True
+A0A1S3LTQ6,LOC100534606,Scavenger receptor class B member 1 (SR-BI),receptor scavenger,510,False,True
+A0A1S3SZZ7,LOC106612859,Scavenger receptor class F member 1,receptor scavenger,953,True,True
+A0A1S3PGF9,LOC106585229,Scavenger receptor class F member 2 isoform X1,receptor scavenger,975,True,True
+A0A1S3LM74,LOC106567402,Scavenger receptor cysteine-rich domain-containing group B protein,receptor scavenger,584,False,True
+A0A1S3LGG3,LOC106566489,Scavenger receptor cysteine-rich type 1 protein M130,receptor scavenger,1309,True,True
+A0A1S3M6H1,LOC106570622,Scavenger receptor cysteine-rich type 1 protein M160 isoform X2,receptor scavenger,414,True,False
+A0ABM3DXY6,marco,Soluble scavenger receptor cysteine-rich domain-containing protein SSC5D,receptor scavenger,422,False,True
+A0ABM3CN32,stab1,Stabilin-1,receptor scavenger,2572,True,True
+A0A1S3SGH7,stab2,Stabilin-2 isoform X1,receptor scavenger,2547,True,True
+A0A1S3QWQ7,tfr1a,Transferrin receptor protein 1,transferrina / hierro,771,False,True
+A0ABM3F1Y7,tfr2,Transferrin receptor protein 2,transferrina / hierro,786,False,True

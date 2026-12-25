@@ -184,15 +184,70 @@ reclustering al 50% ya descartó los que parecían ausencias y eran ortólogos d
 
 ## 2. Lado del salmón y filtro por expresión
 
-Pendiente.
+### 2.1 Universo de partida
 
-- Proteoma de referencia de *S. salar* (Ssal_v3.1).
-- Curación de receptores de inmunidad y adhesión: TLRs, lectinas tipo C, integrinas,
-  receptores scavenger, receptores del complemento, MHC I y II.
-- Integración de las tablas de expresión del investigador (single-cell y
-  transcriptómica de tejidos durante la infección) para quedarse con los receptores
-  expresados en los tipos celulares y la ventana temporal relevantes.
-- Salida: matriz de pares candidatos a co-folding.
+Se descarga el índice completo de UniProt para el taxón 8030 (*Salmo salar*):
+**90.179 entradas**, de las cuales solo 161 están revisadas en Swiss-Prot. Es decir, casi
+toda la anotación del salmón es automática, y hay que tratarla como tal.
+
+Sobre ese índice se aplica un filtro por términos GO y por nombre de familia
+(receptor de señalización transmembrana, receptor de reconocimiento de patrones,
+lectinas, adhesión celular, complemento, presentación de antígeno) más la exigencia de
+estar en la membrana plasmática: quedan **1.501 entradas candidatas**.
+
+### 2.2 Poda
+
+Esas 1.501 no sirven como están: las cadherinas de desarrollo dominan la lista, los
+NLR/NOD son intracelulares y el genoma pseudotetraploide del salmón multiplica cada gen
+en parálogos casi idénticos. La poda es, en orden:
+
+1. Exigir péptido señal o segmento transmembrana (expuesto al exterior): 1.359 de 1.501.
+2. Descartar cadherinas, salvo cadherina-1/E-cadherina, que sí es receptor documentado
+   de bacterias; las protocadherinas y la cadherina-2 son de adhesión homotípica entre
+   células y no de reconocimiento de patógeno: quedan 825.
+3. Quitar entradas no caracterizadas y fragmentos: 824.
+4. Colapsar parálogos por nombre normalizado, un representante por gen (el más largo):
+   224.
+5. Quitar falsos positivos de la clasificación por familia (aciltransferasas etiquetadas
+   como siglec, proteínas de membrana lisosomal): **216 receptores curados**.
+
+El resultado está en `results/receptores_curados.csv`.
+
+### 2.3 Panel tier-0 para el co-folding
+
+216 receptores × 181 antígenos core son 39.096 pares, muy por encima del presupuesto de
+GPU. Se define un panel **tier-0 de 32 receptores** con evidencia publicada de reconocer
+bacterias Gram negativas o de ser usados por ellas como puerta de entrada
+(`results/receptores_tier0.csv`):
+
+| familia | n | ejemplos |
+|---|---|---|
+| receptor scavenger | 8 | MARCO, SR-A3, SR-A5, SR-BI, SCARF1, SCARF2, estabilina-1 y -2 |
+| TLR | 7 | TLR1, TLR2, TLR2 tipo-1, TLR5, TLR9, TLR22 |
+| complemento | 5 | C3, C3aR, receptor de C1q, factor H, DAF/CD55 |
+| integrina | 3 | alfa-5, alfa-V, alfa-X |
+| lectina tipo C | 2 | receptor de manosa de macrófago 1 y 2 |
+| transferrina | 2 | TfR1, TfR2 |
+| siglec | 1 | sialoadhesina |
+| cadherina | 1 | cadherina-1 |
+| MHC | 2 | clase I (UBA), cadena invariante CD74 de clase II |
+| mucina | 1 | mucina-17 |
+
+Esto deja **5.792 pares** de tamizaje, que caben en el presupuesto.
+
+El factor H y DAF van en el panel por el lado contrario: no son puertas de entrada sino
+reguladores del complemento que muchas bacterias secuestran para evadirlo, así que un
+antígeno que los una es interesante justamente por eso.
+
+### 2.4 Pendiente
+
+- Las entradas de UniProt para integrina beta-1 (360 aa) y beta-3 (131 aa) están
+  truncadas; hay que tomar esas secuencias del proteoma RefSeq Ssal_v3.1 antes de
+  plegarlas.
+- Integración de las tablas de expresión del investigador (single-cell y transcriptómica
+  de tejidos durante la infección) para quedarse con los receptores expresados en los
+  tipos celulares y la ventana temporal relevantes. Ese filtro es el que decide el corte
+  final del panel; mientras tanto el tier-0 es por literatura.
 
 ---
 
